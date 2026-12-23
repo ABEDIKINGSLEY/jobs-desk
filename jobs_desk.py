@@ -57,12 +57,11 @@ SOURCES = [
      "link": r"^https://www\.jobberman\.com/listings/[a-z0-9\-]+$"},
     {"name": "NGCareers", "type": "listing",
      "urls": ["https://ngcareers.com/jobs"],
-     "link": r"^https://ngcareers\.com/job/[^?#]+$"},
+     "link": r"^https://(www\.)?ngcareers\.com/(job|listings)/[a-z0-9][^/?#]{8,}$"},
     {"name": "Jobgurus", "type": "listing",
      "urls": ["https://www.jobgurus.com.ng/jobs"],
      "link": r"^https://www\.jobgurus\.com\.ng/jobs/view/[^?#]+$"},
     {"name": "Jobnow", "type": "rss", "url": "https://jobnow.ng/feed/"},
-    {"name": "CareersNGR", "type": "rss", "url": "https://careersngr.com/feed/"},
 ]
 
 # Round-up posts ("Latest Jobs", "Job Openings") are not single vacancies, so they are skipped.
@@ -364,6 +363,25 @@ def read_rss(url):
     return out
 
 
+STATIC_FILE = re.compile(r"(?i)\.(png|jpe?g|gif|svg|webp|ico|css|js|json|woff2?|ttf|xml|pdf)$")
+
+
+def page_urls(page, base):
+    """Every address on a page: links in double, single or no quotes, plus addresses hidden in page data
+    (some sites, like NGCareers, keep their job list as data and draw it with JavaScript)."""
+    raw = re.findall(r"""href\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>"']+))""", page, re.I)
+    found = [a or b or c for a, b, c in raw]
+    text = page.replace("\\/", "/").replace("\\u002F", "/").replace("\\u002f", "/")
+    found += re.findall(r"https?://[^\s\"'<>\\)]+", text)
+    found += re.findall(r'"(/[a-z][a-z0-9\-]*/[^"\s<>]{3,})"', text)
+    out = []
+    for h in found:
+        full = urllib.parse.urljoin(base, html.unescape(h.strip())).split("?")[0].split("#")[0].rstrip(".,;")
+        if full.startswith("http") and not STATIC_FILE.search(full) and full not in out:
+            out.append(full)
+    return out
+
+
 def listing_links(source):
     pattern = re.compile(source["link"])
     links = []
@@ -371,8 +389,7 @@ def listing_links(source):
         if not allowed(url):
             raise RuntimeError("robots.txt asks bots not to read this site (respected)")
         page = fetch_text(url)
-        for href in re.findall(r'href="([^"#]+)"', page):
-            full = urllib.parse.urljoin(url, html.unescape(href)).split("?")[0].split("#")[0]
+        for full in page_urls(page, url):
             if pattern.search(full) and full not in links:
                 links.append(full)
         time.sleep(REQUEST_PAUSE_SECONDS)
@@ -1140,8 +1157,7 @@ def diagnose(src):
         return f"(page could not be opened: {e})"
     shapes = {}
     host = urllib.parse.urlsplit(src["urls"][0]).netloc.replace("www.", "")
-    for href in re.findall(r'href="([^"#]+)"', page):
-        full = urllib.parse.urljoin(src["urls"][0], html.unescape(href)).split("?")[0]
+    for full in page_urls(page, src["urls"][0]):
         parts = urllib.parse.urlsplit(full)
         if host not in parts.netloc:
             continue
@@ -1149,7 +1165,7 @@ def diagnose(src):
                 for x in parts.path.strip("/").split("/")]
         key = parts.netloc + "/" + "/".join(segs)
         shapes.setdefault(key, [0, full])[0] += 1
-    top = sorted(shapes.items(), key=lambda kv: -kv[1][0])[:5]
+    top = sorted(shapes.items(), key=lambda kv: (-(kv[0].count("/") >= 2 and kv[1][0] >= 3), -kv[1][0]))[:5]
     return f"page {len(page) // 1000}kB; link types: " + "; ".join(f"{n}× {ex}" for _, (n, ex) in top)
 
 
