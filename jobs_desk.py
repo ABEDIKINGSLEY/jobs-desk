@@ -975,11 +975,30 @@ def image_public_url(image_path):
     return f"https://raw.githubusercontent.com/{repo}/main/{image_path.replace(os.sep, '/')}"
 
 
+LITTLE_RESERVED = set("\\|{}@[]()<>#*_~")
+
+
+def linkedin_little_text(text):
+    """LinkedIn's 'little Text Format': brackets, # and similar must be escaped, or LinkedIn cuts the post
+    off at the first one. Hashtags become real, clickable hashtags."""
+    out, i = [], 0
+    while i < len(text):
+        m = re.match(r"#([A-Za-z][A-Za-z0-9_]*)", text[i:])
+        if m and (i == 0 or not text[i - 1].isalnum()):
+            out.append("{hashtag|\\#|" + m.group(1) + "}")
+            i += len(m.group(0))
+            continue
+        ch = text[i]
+        out.append("\\" + ch if ch in LITTLE_RESERVED else ch)
+        i += 1
+    return "".join(out)
+
+
 def post_linkedin_via_make(text, image_path, did):
     hook = os.environ.get("MAKE_WEBHOOK_URL")
     if not hook:
         raise RuntimeError("LinkedIn Page not set up (MAKE_WEBHOOK_URL missing, guide Part 5)")
-    status, r = http("POST", hook, json_body={"text": text, "image_url": image_public_url(image_path),
+    status, r = http("POST", hook, json_body={"text": linkedin_little_text(text), "image_url": image_public_url(image_path),
                                               "draft_id": did, "brand": BRAND}, timeout=60)
     if status >= 400:
         raise RuntimeError(f"Make.com refused the post ({status}): {str(r)[:200]}. Is the scenario switched ON?")
