@@ -1,0 +1,89 @@
+name: Jobs desk
+
+on:
+  schedule:
+    - cron: "30 6 * * *"          # daily collection and draft: 07:30 Lagos time, every day
+    - cron: "15,45 6-21 * * *"    # check your Telegram taps and commands: twice an hour, 07:15-22:45 Lagos time
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        options: [test, daily, poll, makesample]
+        default: test
+
+permissions:
+  contents: write                 # saves the job list, website and state back to the repository
+
+concurrency:
+  group: jobs-desk
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Choose mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODE="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "30 6 * * *" ]; then MODE="daily"
+          else MODE="poll"; fi
+          echo "MODE=$MODE" >> "$GITHUB_ENV"
+          echo "Mode: $MODE"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install libraries
+        run: pip install -r requirements.txt
+
+      - name: Run the jobs desk
+        timeout-minutes: 30
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CAREERS_FB_PAGE_ID: ${{ secrets.CAREERS_FB_PAGE_ID }}
+          CAREERS_FB_PAGE_TOKEN: ${{ secrets.CAREERS_FB_PAGE_TOKEN }}
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python jobs_desk.py "$MODE"
+
+      - name: Save jobs, website and state
+        if: always()
+        run: |
+          git config user.name "jobs-desk-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data docs 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Jobs desk update ($MODE)"
+            for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          fi
+
+      - name: Answer taps instantly for 10 minutes
+        timeout-minutes: 12
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CAREERS_FB_PAGE_ID: ${{ secrets.CAREERS_FB_PAGE_ID }}
+          CAREERS_FB_PAGE_TOKEN: ${{ secrets.CAREERS_FB_PAGE_TOKEN }}
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python jobs_desk.py wait
+
+      - name: Save again
+        if: always()
+        run: |
+          git add -A data docs 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Jobs desk update ($MODE, after approvals)"
+            for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          fi
