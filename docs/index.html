@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abedi Kingsley Careers: jobs in Nigeria</title>
+<meta name="description" content="Open job vacancies across Nigeria, with closing dates and links to apply. Updated daily.">
+<style>
+:root{--ink:#1E3A2F;--brass:#B8873B;--paper:#F4EFE6;--card:#fff;--muted:#6E6A60;--line:#E3DCCF;--red:#B3261E}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+background:var(--paper);color:#222}header{background:var(--ink);color:#fff;padding:22px 16px}
+.wrap{max-width:980px;margin:0 auto}h1{margin:0;font-family:Georgia,serif;font-weight:400;font-size:28px}
+h1 b{color:#E6C58A;font-weight:400}.sub{opacity:.85;margin-top:4px;font-size:14px}
+.safety{background:#FFF4E5;border-left:4px solid var(--brass);padding:10px 12px;margin:14px 0;font-size:14px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:12px 0}
+input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:#fff}
+label.chk{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--muted);margin:4px 0 10px}
+.count{color:var(--muted);font-size:14px;margin:6px 0 10px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0;
+display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.job h3{margin:0 0 4px;font-size:17px;color:var(--ink)}.meta{font-size:14px;color:var(--muted)}
+.tags{margin-top:6px}.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:#EEE7DA;
+color:#5a4a2a;margin:2px 4px 0 0}.warn{background:#FDECEA;color:var(--red)}
+.dl{white-space:nowrap;text-align:right;font-size:13px;color:var(--muted)}.dl b{display:block;font-size:15px;color:var(--ink)}
+.soon b{color:var(--red)}a.apply{display:inline-block;margin-top:8px;background:var(--ink);color:#fff;
+text-decoration:none;padding:8px 12px;border-radius:8px;font-size:14px}footer{color:var(--muted);font-size:13px;
+padding:24px 0 40px}@media(max-width:700px){.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/3}
+.job{flex-direction:column}.dl{text-align:left}}
+</style></head><body>
+<header><div class="wrap"><h1>Abedi Kingsley Careers</h1>
+<div class="sub">Open job vacancies across Nigeria, with closing dates. Updated daily. <span id="upd"></span></div></div></header>
+<main class="wrap" style="padding:0 16px">
+<div class="safety"><b>Stay safe:</b> Apply only through the official link. Never pay anyone for a job, a form or an interview. Jobs marked “check carefully” had warning signs.</div>
+<div class="controls">
+<input id="q" placeholder="Search job title or company, e.g. accountant">
+<select id="state"><option value="">All states</option></select>
+<select id="sector"><option value="">All sectors</option></select>
+<select id="sort"><option value="deadline">Closing soonest</option><option value="new">Newest first</option></select>
+</div>
+<label class="chk"><input type="checkbox" id="grad" style="width:auto"> Graduate, internship and NYSC roles only</label>
+<label class="chk"><input type="checkbox" id="safe" style="width:auto" checked> Hide jobs with warning signs</label>
+<div class="count" id="count"></div><div id="list"></div>
+<footer>Listings are collected from public Nigerian job sites and link to the original advert. Always confirm details
+on the employer's own page before applying. Abedi Kingsley Careers is not the employer and does not charge anyone.</footer>
+</main>
+<script>
+let JOBS=[];const $=id=>document.getElementById(id);
+const fmt=d=>d?new Date(d+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"";
+function daysLeft(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+"T00:00:00")-t)/864e5)}
+function esc(s){return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function render(){const q=$("q").value.toLowerCase().trim(),st=$("state").value,se=$("sector").value;
+let rows=JOBS.filter(j=>(!q||(j.title+" "+(j.company||"")).toLowerCase().includes(q))&&(!st||j.state===st)&&
+(!se||j.sector===se)&&(!$("grad").checked||j.graduate)&&(!$("safe").checked||!j.risk));
+rows.sort($("sort").value==="new"?(a,b)=>b.first_seen.localeCompare(a.first_seen):
+(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"));
+$("count").textContent=rows.length+" open job"+(rows.length===1?"":"s");
+$("list").innerHTML=rows.slice(0,600).map(j=>{const n=daysLeft(j.deadline);
+const dl=j.deadline?`<div class="dl ${n<=3?"soon":""}"><b>${n===0?"Closes today":n+" day"+(n===1?"":"s")+" left"}</b>Closes ${fmt(j.deadline)}</div>`:
+`<div class="dl"><b>Deadline not stated</b>Added ${fmt(j.first_seen)}</div>`;
+return `<div class="job"><div><h3>${esc(j.title)}</h3><div class="meta">${esc(j.company||"Employer not named")} · ${esc(j.location||j.state)}</div>
+<div class="tags"><span class="tag">${esc(j.sector)}</span><span class="tag">${esc(j.state)}</span>${j.graduate?'<span class="tag">Graduate / entry level</span>':""}
+${j.risk?`<span class="tag warn">Check carefully: ${esc(j.risk_reason)}</span>`:""}</div>
+<a class="apply" href="${esc(j.link)}" target="_blank" rel="noopener nofollow">View and apply on ${esc(j.source)}</a></div>${dl}</div>`}).join("")}
+fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{JOBS=d.jobs;$("upd").textContent="Last updated "+d.updated+".";
+[...new Set(JOBS.map(j=>j.state))].sort().forEach(s=>$("state").add(new Option(s,s)));
+[...new Set(JOBS.map(j=>j.sector))].sort().forEach(s=>$("sector").add(new Option(s,s)));render()});
+["q","state","sector","sort","grad","safe"].forEach(id=>$(id).addEventListener("input",render));
+</script></body></html>
