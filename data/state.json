@@ -1,12 +1,12 @@
 {
- "tg_offset": 0,
+ "tg_offset": 108802143,
  "drafts": {
   "12232146": {
    "id": "12232146",
    "post": "New vacancies worth a look this Wednesday.\n\n1. Several vacancies, Prowess Outsourcing Limited (Nigeria). Closes 25 Dec.\nhttps://www.jobgurus.com.ng/jobs/view/job-openings-at-prowess-outsourcing-limited-2\n\n2. Brand & Creative Lead, Arqvera Homes Limited (Abuja, Abuja). Closes 31 Dec.\nhttps://www.myjobmag.com/job/brand-and-creative-lead-arqvera-homes-limited\n\n3. Head of Administration, Corona Schools (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/head-of-administration-corona-schools\n\n4. Social Media Operations Specialist, Alheri Lending Company Limited (Kano, Kano). Closes 8 Jan.\nhttps://www.myjobmag.com/job/social-media-operations-specialist-alheri-lending-company-limited\n\n5. Customer Relations Officer, iCare Clinics (Oyo, Oyo). Closes 30 Dec.\nhttps://www.myjobmag.com/job/customer-relations-officer-icare-clinics-2\n\n6. Van Driver, VanRentalsNG (Lagos, Lagos). Closes 28 Dec.\nhttps://www.myjobmag.com/job/van-driver-vanrentalsng\n\n7. Supervisor, alsh Blanc Services Ltd (Abuja, Abuja). Closes 27 Dec.\nhttps://www.myjobmag.com/job/supervisor-alsh-blanc-services-ltd\n\n8. DevOps and Cloud Engineer, Virtual Nation (Remote). Closes 22 Jan.\nhttps://www.myjobmag.com/job/devops-and-cloud-engineer-virtual-nation\n\n9. Fine - Art Teacher, Kids Glory Int'l School (Lagos, Lagos). Closes 9 Jan.\nhttps://www.myjobmag.com/job/fine-art-teacher-kids-glory-intl-school\n\n10. Maintenance Officer - Electrical, BONS Industries Limited (Enugu, Enugu). Closes 15 Jan.\nhttps://www.myjobmag.com/job/maintenance-officer-electrical-bons-industries-limited\n\n196 new roles were added today. See all 196 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/12232146.png",
    "created": "2026-12-23T21:46:31.388773+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 57,
@@ -69,7 +69,15 @@
    ]
   }
  },
- "posted": [],
+ "posted": [
+  {
+   "id": "12232146",
+   "when": "2026-12-23T21:47:14.728053+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  }
+ ],
  "seen_links": {
   "https://www.myjobmag.com/job/business-development-officer-recruitmentbod-africa": "2026-12-23T21:41:30.547248+00:00",
   "https://www.myjobmag.com/job/devops-and-cloud-engineer-virtual-nation": "2026-12-23T21:41:31.834334+00:00",
@@ -323,6 +331,5 @@
   },
   "new": 196,
   "open": 196
- },
- "wait_for": "12232146"
+ }
 }
