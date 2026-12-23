@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802143,
+ "tg_offset": 108802146,
  "drafts": {
   "12232146": {
    "id": "12232146",
@@ -66,6 +66,73 @@
    "tg_message_ids": [
     8,
     9
+   ]
+  },
+  "12232204": {
+   "id": "12232204",
+   "post": "New vacancies worth a look this Wednesday.\n\n1. Hospital Accountant, Cypresshill Hospital (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/hospital-accountant-cypresshill-hospital-1\n\n2. Digital Marketing Assistant, MyJobMag Limited (Lagos, Lagos). Closes 14 Jan.\nhttps://www.myjobmag.com/job/digital-marketing-assistant-myjobmag-com\n\n3. School Counsellor, Corona Schools (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/school-counsellor-corona-schools\n\n4. Social Media Personnel - Oshodi, Whip Smart Service Providers Limited (Oshodi - Isolo, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/social-media-personnel-oshodi-whip-smart-service-providers-limited\n\n5. House Keeping Assistant Manager - Festac 4, Rekopel Resources Ltd (Festac Town, Lagos). Closes 4 Jan.\nhttps://www.myjobmag.com/job/house-keeping-assistant-manager-festac-4-rekopel-resources-ltd\n\n6. Excavator Operator, Sinoma NJZC International Construction Ltd (Lagos, Lagos). Closes 14 Jan.\nhttps://www.myjobmag.com/job/excavator-operator-sinoma-njzc-international-construction-ltd\n\n7. Senior DevOps Engineer, Troven Solution Services Ltd (Lagos, Lagos). Closes 8 Jan.\nhttps://www.myjobmag.com/job/senior-devops-engineer-troven-solution-services-ltd\n\n8. Junior Recruiter, Whip Smart Service Providers Limited (Lagos, Lagos). Closes 15 Jan.\nhttps://www.myjobmag.com/job/junior-recruiter-whip-smart-service-providers-limited-4\n\n9. Field Operations Manager, Golden Events and Marketing Supports Ltd (Lagos, Lagos). Closes 20 Jan.\nhttps://www.myjobmag.com/job/office-administrator-golden-events-and-marketing-supports-ltd\n\n10. Recruitment and Talent Coordinator, Virtual Nation (Remote). Closes 21 Jan.\nhttps://www.myjobmag.com/job/recruitment-and-talent-coordinator-virtual-nation\n\n37 new roles were added today. See all 233 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
+   "image": "docs/cards/12232204.png",
+   "created": "2026-12-23T22:04:44.667131+00:00",
+   "status": "pending",
+   "report": {
+    "MyJobMag": {
+     "links": 61,
+     "read": 25,
+     "new": 24,
+     "with_deadline": 23,
+     "structured": 23,
+     "error": ""
+    },
+    "Hot Nigerian Jobs": {
+     "links": 73,
+     "read": 13,
+     "new": 13,
+     "with_deadline": 11,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobberman": {
+     "links": 48,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobgurus": {
+     "links": 30,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobnow": {
+     "links": 10,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    }
+   },
+   "flagged": 12,
+   "jobs": [
+    "c9654b1971a6",
+    "e96c5aff754a",
+    "45a6f7c4d93f",
+    "f3bf44fd4e4f",
+    "259cafe17d66",
+    "3fa6b40c93a0",
+    "c68d475089f7",
+    "3a5e51de7668",
+    "8870c8b9a516",
+    "55a5c06c74dc"
+   ],
+   "email": "sent to 1 address",
+   "tg_message_ids": [
+    16,
+    17
    ]
   }
  },
@@ -283,53 +350,92 @@
   "https://jobnow.ng/digital-instructional-facilitator-at-coderina-education-and-technology-foundation/": "2026-12-23T21:46:26.111503+00:00",
   "https://jobnow.ng/marketing-manager-ecommerce-ibadan-at-capsgain-solutions/": "2026-12-23T21:46:27.262020+00:00",
   "https://jobnow.ng/sales-executive-education-and-creative-production-at-nsibidi-fables/": "2026-12-23T21:46:28.478528+00:00",
-  "https://jobnow.ng/senior-internal-audit-manager-at-sweet-sensation/": "2026-12-23T21:46:29.730897+00:00"
+  "https://jobnow.ng/senior-internal-audit-manager-at-sweet-sensation/": "2026-12-23T21:46:29.730897+00:00",
+  "https://www.myjobmag.com/job/hospital-accountant-cypresshill-hospital-1": "2026-12-23T22:03:38.297603+00:00",
+  "https://www.myjobmag.com/job/sales-manager-north-central-region-powerchina-jepcc": "2026-12-23T22:03:39.717592+00:00",
+  "https://www.myjobmag.com/job/inventory-officer-ukah-bookkeeping-services": "2026-12-23T22:03:41.002064+00:00",
+  "https://www.myjobmag.com/job/people-and-culture-manager-recruitmentbod-africa-1": "2026-12-23T22:03:42.280976+00:00",
+  "https://www.myjobmag.com/job/inventory-and-sales-admin-officer-sovereign-quint-iddeas-limited": "2026-12-23T22:03:43.622710+00:00",
+  "https://www.myjobmag.com/job/sales-officers-business-development-officer": "2026-12-23T22:03:44.965535+00:00",
+  "https://www.myjobmag.com/job/recruitment-and-talent-coordinator-virtual-nation": "2026-12-23T22:03:46.193233+00:00",
+  "https://www.myjobmag.com/job/head-of-maintenance-best-service-raya": "2026-12-23T22:03:47.457778+00:00",
+  "https://www.myjobmag.com/job/social-media-personnel-oshodi-whip-smart-service-providers-limited": "2026-12-23T22:03:48.699225+00:00",
+  "https://www.myjobmag.com/job/house-keeping-assistant-manager-festac-4-rekopel-resources-ltd": "2026-12-23T22:03:50.035391+00:00",
+  "https://www.myjobmag.com/job/project-officer-livestock-cohort-for-existential-emergency-relief": "2026-12-23T22:03:51.305641+00:00",
+  "https://www.myjobmag.com/job/extension-officer-cohort-for-existential-emergency-relief": "2026-12-23T22:03:52.573671+00:00",
+  "https://www.myjobmag.com/job/school-counsellor-corona-schools": "2026-12-23T22:03:53.837449+00:00",
+  "https://www.myjobmag.com/job/excavator-operator-sinoma-njzc-international-construction-ltd": "2026-12-23T22:03:55.178712+00:00",
+  "https://www.myjobmag.com/job/tender-notice-terre-des-hommes-foundation-tdh-1": "2026-12-23T22:03:56.496780+00:00",
+  "https://www.myjobmag.com/job/graphic-artist-nicole-sinclair-consulting": "2026-12-23T22:03:57.776181+00:00",
+  "https://www.myjobmag.com/job/managing-director-chief-executive-officer-md-ceo-resort-consult-limited": "2026-12-23T22:03:59.022141+00:00",
+  "https://www.myjobmag.com/job/housekeeper-5": "2026-12-23T22:04:00.364771+00:00",
+  "https://www.myjobmag.com/job/senior-devops-engineer-troven-solution-services-ltd": "2026-12-23T22:04:01.614656+00:00",
+  "https://www.myjobmag.com/job/internal-control-and-inventory-officer-cardinal-torch-company-limited": "2026-12-23T22:04:02.869213+00:00",
+  "https://www.myjobmag.com/job/finance-officer-easii-q-hikima-community-mobilization-and-development-initiative": "2026-12-23T22:04:04.131113+00:00",
+  "https://www.myjobmag.com/job/digital-marketing-assistant-myjobmag-com": "2026-12-23T22:04:05.394755+00:00",
+  "https://www.myjobmag.com/job/igbo-language-teacher-grace-court-schools-2": "2026-12-23T22:04:06.670767+00:00",
+  "https://www.myjobmag.com/job/office-administrator-golden-events-and-marketing-supports-ltd": "2026-12-23T22:04:07.951772+00:00",
+  "https://www.myjobmag.com/job/junior-recruiter-whip-smart-service-providers-limited-4": "2026-12-23T22:04:09.219707+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011116/marketing-specialists-remote-at-astria-learning.html": "2026-12-23T22:04:14.494529+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011114/digital-marketer-at-ida-beauty-llc.html": "2026-12-23T22:04:16.302493+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011111/sme-officer-at-treasures-microfinance-bank.html": "2026-12-23T22:04:17.878559+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011109/sales-manager-commerce-ecommerce-retail-at-fortitu.html": "2026-12-23T22:04:19.585873+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011107/state-employment-enterprise-assistant-at-young-afr.html": "2026-12-23T22:04:21.141441+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011104/front-desk-social-media-content-creator-and-social.html": "2026-12-23T22:04:22.720967+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011337/sweet-sensations-confectionery-limited-job-recruit.html": "2026-12-23T22:04:24.524255+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011069/sales-business-development-executive-at-permanent.html": "2026-12-23T22:04:26.310860+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011050/business-development-executive-at-a-formidable-iso.html": "2026-12-23T22:04:27.892908+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011042/procurement-admin-officer-at-dios-dlite.html": "2026-12-23T22:04:29.447179+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011019/member-experience-officer-at-chevron-employees-mul.html": "2026-12-23T22:04:31.019115+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011017/accounts-officer-at-chevron-employees-multipurpose.html": "2026-12-23T22:04:32.593096+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011003/health-assistant-at-a-pharmacy-and-store.html": "2026-12-23T22:04:34.430588+00:00"
  },
  "report": {
   "date": "2026-12-23",
   "sources": {
    "MyJobMag": {
-    "links": 57,
-    "read": 57,
-    "new": 57,
-    "with_deadline": 52,
-    "structured": 52,
+    "links": 61,
+    "read": 25,
+    "new": 24,
+    "with_deadline": 23,
+    "structured": 23,
     "error": ""
    },
    "Hot Nigerian Jobs": {
     "links": 73,
-    "read": 60,
-    "new": 59,
-    "with_deadline": 51,
+    "read": 13,
+    "new": 13,
+    "with_deadline": 11,
     "structured": 0,
     "error": ""
    },
    "Jobberman": {
     "links": 48,
-    "read": 48,
-    "new": 41,
-    "with_deadline": 48,
-    "structured": 48,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
+    "structured": 0,
     "error": ""
    },
    "Jobgurus": {
     "links": 30,
-    "read": 30,
-    "new": 30,
-    "with_deadline": 3,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
     "structured": 0,
     "error": ""
    },
    "Jobnow": {
     "links": 10,
-    "read": 10,
-    "new": 9,
-    "with_deadline": 2,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
     "structured": 0,
     "error": ""
    }
   },
-  "new": 196,
-  "open": 196
- }
+  "new": 37,
+  "open": 233
+ },
+ "wait_for": "12232204"
 }
