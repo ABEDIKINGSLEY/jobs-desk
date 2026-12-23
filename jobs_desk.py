@@ -50,8 +50,8 @@ SOURCES = [
      "urls": ["https://www.myjobmag.com/jobs", "https://www.myjobmag.com/jobs/2"],
      "link": r"^https://www\.myjobmag\.com/jobs?/[a-z0-9][a-z0-9\-]{12,}/?$"},
     {"name": "Hot Nigerian Jobs", "type": "listing",
-     "urls": ["https://www.hotnigerianjobs.com/"],
-     "link": r"^https://www\.hotnigerianjobs\.com/hotjobs/\d+/[^/]+$"},
+     "urls": ["https://www.hotnigerianjobs.com/", "https://www.hotnigerianjobs.com/hotjobs/"],
+     "link": r"^https?://(www\.)?hotnigerianjobs\.com/hotjobs/\d+/[^/?#]+"},
     {"name": "Jobberman", "type": "listing",
      "urls": ["https://www.jobberman.com/jobs"],
      "link": r"^https://www\.jobberman\.com/listings/[a-z0-9\-]+$"},
@@ -62,7 +62,13 @@ SOURCES = [
      "urls": ["https://www.jobgurus.com.ng/jobs"],
      "link": r"^https://www\.jobgurus\.com\.ng/jobs/view/[^?#]+$"},
     {"name": "Jobnow", "type": "rss", "url": "https://jobnow.ng/feed/"},
+    {"name": "CareersNGR", "type": "rss", "url": "https://careersngr.com/feed/"},
 ]
+
+# Round-up posts ("Latest Jobs", "Job Openings") are not single vacancies, so they are skipped.
+GENERIC_TITLE = (r"(?i)^(latest|new|current|today'?s|recent|top|hot|fresh)?\s*(job|jobs|vacanc(y|ies)|openings?|"
+                 r"recruitments?|careers?|job openings|jobs in nigeria|job vacancies)(\s+in\s+nigeria)?"
+                 r"(\s+\w+\s+\d{4})?$|^(job openings|latest jobs|jobs? today)\b")
 
 # ====================================================================== (code below rarely needs editing)
 
@@ -366,7 +372,7 @@ def listing_links(source):
             raise RuntimeError("robots.txt asks bots not to read this site (respected)")
         page = fetch_text(url)
         for href in re.findall(r'href="([^"#]+)"', page):
-            full = urllib.parse.urljoin(url, html.unescape(href)).split("?")[0]
+            full = urllib.parse.urljoin(url, html.unescape(href)).split("?")[0].split("#")[0]
             if pattern.search(full) and full not in links:
                 links.append(full)
         time.sleep(REQUEST_PAUSE_SECONDS)
@@ -499,7 +505,7 @@ def collect(st):
                     time.sleep(REQUEST_PAUSE_SECONDS)
                 rep["read"] += 1
                 job = parse_job_page(page, link, name)
-                if not job.get("title") or len(job["title"]) < 4:
+                if not job.get("title") or len(job["title"]) < 4 or re.search(GENERIC_TITLE, job["title"].strip()):
                     continue
                 rep["structured"] += 1 if job.get("structured") else 0
                 rep["with_deadline"] += 1 if job.get("deadline") else 0
@@ -1126,6 +1132,27 @@ def run_wait():
     save_state(st)
 
 
+def diagnose(src):
+    """Short summary of the kinds of links on a listing page, so the link pattern can be fixed."""
+    try:
+        page = fetch_text(src["urls"][0], tries=1)
+    except Exception as e:
+        return f"(page could not be opened: {e})"
+    shapes = {}
+    host = urllib.parse.urlsplit(src["urls"][0]).netloc.replace("www.", "")
+    for href in re.findall(r'href="([^"#]+)"', page):
+        full = urllib.parse.urljoin(src["urls"][0], html.unescape(href)).split("?")[0]
+        parts = urllib.parse.urlsplit(full)
+        if host not in parts.netloc:
+            continue
+        segs = [re.sub(r"\d+", "N", x) if re.search(r"\d", x) and len(x) < 12 else ("*" if len(x) > 12 else x)
+                for x in parts.path.strip("/").split("/")]
+        key = parts.netloc + "/" + "/".join(segs)
+        shapes.setdefault(key, [0, full])[0] += 1
+    top = sorted(shapes.items(), key=lambda kv: -kv[1][0])[:5]
+    return f"page {len(page) // 1000}kB; link types: " + "; ".join(f"{n}× {ex}" for _, (n, ex) in top)
+
+
 def run_test():
     st = load_state()
     lines = [f"🔔 {BRAND} test (nothing will be posted)"]
@@ -1144,9 +1171,13 @@ def run_test():
                         pass
                     time.sleep(REQUEST_PAUSE_SECONDS)
             ok_dl = sum(1 for j in sample if j.get("deadline"))
+            generic = sum(1 for j in sample if re.search(GENERIC_TITLE, (j.get("title") or "").strip()))
             ex = f' e.g. "{sample[0]["title"][:50]}"' if sample else ""
-            lines.append(f"{'✅' if links else '⚠️'} {src['name']}: {len(links)} job links, "
+            good = links and generic < len(sample)
+            lines.append(f"{'✅' if good else '⚠️'} {src['name']}: {len(links)} job links, "
                          f"{ok_dl}/{len(sample)} samples with a deadline{ex}")
+            if not good and src["type"] == "listing":
+                lines.append("   " + diagnose(src))
         except Exception as e:
             lines.append(f"⚠️ {src['name']}: {str(e)[:120]}")
     page, token = os.environ.get("CAREERS_FB_PAGE_ID"), os.environ.get("CAREERS_FB_PAGE_TOKEN")
