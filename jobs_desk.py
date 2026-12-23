@@ -47,17 +47,15 @@ EMAIL_BCC = True                       # with several recipients, hide their add
 # The test mode reports how each source performs, so sources can be tuned or added here.
 SOURCES = [
     {"name": "MyJobMag", "type": "listing",
-     "urls": ["https://www.myjobmag.com/jobs", "https://www.myjobmag.com/jobs/2"],
+     "urls": ["https://www.myjobmag.com/jobs", "https://www.myjobmag.com/jobs/2", "https://www.myjobmag.com/jobs/3"],
      "link": r"^https://www\.myjobmag\.com/jobs?/[a-z0-9][a-z0-9\-]{12,}/?$"},
     {"name": "Hot Nigerian Jobs", "type": "listing",
      "urls": ["https://www.hotnigerianjobs.com/", "https://www.hotnigerianjobs.com/hotjobs/"],
      "link": r"^https?://(www\.)?hotnigerianjobs\.com/hotjobs/\d+/[^/?#]+"},
     {"name": "Jobberman", "type": "listing",
-     "urls": ["https://www.jobberman.com/jobs"],
+     "urls": ["https://www.jobberman.com/jobs", "https://www.jobberman.com/jobs?page=2",
+              "https://www.jobberman.com/jobs?page=3"],
      "link": r"^https://www\.jobberman\.com/listings/[a-z0-9\-]+$"},
-    {"name": "NGCareers", "type": "listing",
-     "urls": ["https://ngcareers.com/jobs"],
-     "link": r"^https://(www\.)?ngcareers\.com/(job|listings)/[a-z0-9][^/?#]{8,}$"},
     {"name": "Jobgurus", "type": "listing",
      "urls": ["https://www.jobgurus.com.ng/jobs"],
      "link": r"^https://www\.jobgurus\.com\.ng/jobs/view/[^?#]+$"},
@@ -297,7 +295,7 @@ def ld_location(d):
 def parse_job_page(page, url, source):
     """Return one job dict from an advert page (structured data first, page text as fallback)."""
     body = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", page)
-    text = clean(body, 20000)
+    text = clean(body, 200000)
     lines = [clean(x, 300) for x in re.split(r"(?i)<(?:/?p|/?div|/?li|br\s*/?|/?h\d|/?tr|/?td)[^>]*>|\n", body)]
     lines = [x for x in lines if x]
     lds = json_ld_jobs(page)
@@ -320,6 +318,12 @@ def parse_job_page(page, url, source):
         job["title"] = clean(m.group(1), 140) if m else ""
         job["title"] = re.sub(r"\s*[|\-–]\s*(MyJobMag|Jobberman|Hot ?Nigerian ?Jobs|NGCareers|Jobgurus|Jobnow).*$", "",
                               job["title"], flags=re.I)
+    # "CarePoint Hospital Limited Job Recruitment (4 Positions)" -> company + "4 vacancies"
+    m = re.match(r"(?i)^(.{3,90}?)\s+(?:job\s+)?(?:recruitment|vacancies|openings|job\s+openings)"
+                 r"(?:\s*\(\s*(\d+)\s*positions?\s*\))?(?:\s*\d{4})?\s*$", job.get("title", ""))
+    if m and not job.get("company") and not re.search(GENERIC_TITLE, m.group(1)):
+        job["company"] = m.group(1).strip()
+        job["title"] = f"{m.group(2)} vacancies" if m.group(2) else "Several vacancies"
     if not job.get("company"):
         m = re.search(r"\b(?:at|@)\s+(.{3,80})$", job["title"])
         job["company"] = m.group(1).strip() if m else ""
@@ -522,8 +526,12 @@ def collect(st):
                     time.sleep(REQUEST_PAUSE_SECONDS)
                 rep["read"] += 1
                 job = parse_job_page(page, link, name)
-                if not job.get("title") or len(job["title"]) < 4 or re.search(GENERIC_TITLE, job["title"].strip()):
+                if not job.get("title") or len(job["title"]) < 4:
                     continue
+                if re.search(GENERIC_TITLE, job["title"].strip()):
+                    if not job.get("company"):
+                        continue                     # a round-up post, not a vacancy
+                    job["title"] = "Several vacancies"   # e.g. "Job Openings at Dangote"
                 rep["structured"] += 1 if job.get("structured") else 0
                 rep["with_deadline"] += 1 if job.get("deadline") else 0
                 if job.get("deadline") and job["deadline"] < today:
@@ -1187,7 +1195,8 @@ def run_test():
                         pass
                     time.sleep(REQUEST_PAUSE_SECONDS)
             ok_dl = sum(1 for j in sample if j.get("deadline"))
-            generic = sum(1 for j in sample if re.search(GENERIC_TITLE, (j.get("title") or "").strip()))
+            generic = sum(1 for j in sample if re.search(GENERIC_TITLE, (j.get("title") or "").strip())
+                          and not j.get("company"))
             ex = f' e.g. "{sample[0]["title"][:50]}"' if sample else ""
             good = links and generic < len(sample)
             lines.append(f"{'✅' if good else '⚠️'} {src['name']}: {len(links)} job links, "
