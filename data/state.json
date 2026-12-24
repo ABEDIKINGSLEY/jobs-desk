@@ -134,6 +134,73 @@
     16,
     17
    ]
+  },
+  "12240743": {
+   "id": "12240743",
+   "post": "Here are some of today's new jobs in Nigeria, 24 December.\n\n1. Business Manager (Accountant), Corona Schools (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/business-manager-accountant-corona-schools\n\n2. Marketing & Sales Manager, Arqvera Homes Limited (Abuja, Abuja). Closes 31 Dec.\nhttps://www.myjobmag.com/job/marketing-and-sales-manager-arqvera-homes-limited\n\n3. Medical Lab Scientist - Chemistry Major and Med Lab Tech, Cypresshill Hospital (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/medical-lab-scientist-chemistry-major-and-med-lab-tech-cypresshill-hospital-1\n\n4. Subject Teacher, Corona Schools (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/subject-teacher-corona-schools\n\n5. Mechanical Engineer, BNSL Limited (Ogun, Ogun). Closes 7 Jan.\nhttps://www.myjobmag.com/job/mechanical-engineer-bnsl-limited\n\n6. Social Media Manager & Digital Content Creator, Harolen Systems (Lagos, Lagos; Enugu, Enugu; Anambra, Anambra; Ebonyi, Ebonyi; Abuja, Abuja; Abia, Abia; Adamawa, Ada). Closes 20 Jan.\nhttps://www.myjobmag.com/job/social-media-manager-and-digital-content-creator-harolen-systems\n\n7. Guest Service Agent, The Providence Hotel (Lagos, Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/guest-service-agent-the-providence-hotel-1\n\n8. Several vacancies, Dangote (Nigeria (various)). Deadline not stated.\nhttps://www.myjobmag.com/jobs/fresh-jobs-at-dangote-32\n\n9. Legal Associate, Workatlas Consult Limited (Lagos, Lagos). Closes 18 Jan.\nhttps://www.myjobmag.com/job/legal-associate-workatlas-consult-limited-1\n\n10. Call Center Representative, Odixcity Consulting (Nigeria (various)). Closes 23 Jan.\nhttps://www.myjobmag.com/job/call-center-representative-odixcity-consulting-1\n\n43 new roles were added today. See all 274 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
+   "image": "docs/cards/12240743.png",
+   "created": "2026-12-24T07:43:18.079438+00:00",
+   "status": "pending",
+   "report": {
+    "MyJobMag": {
+     "links": 67,
+     "read": 40,
+     "new": 40,
+     "with_deadline": 38,
+     "structured": 38,
+     "error": ""
+    },
+    "Hot Nigerian Jobs": {
+     "links": 72,
+     "read": 2,
+     "new": 2,
+     "with_deadline": 2,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobberman": {
+     "links": 48,
+     "read": 2,
+     "new": 1,
+     "with_deadline": 2,
+     "structured": 2,
+     "error": ""
+    },
+    "Jobgurus": {
+     "links": 30,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobnow": {
+     "links": 10,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    }
+   },
+   "flagged": 2,
+   "jobs": [
+    "16ecc7ee37ba",
+    "3bf255eb4273",
+    "7c84c20934fa",
+    "75d453bd1ec2",
+    "b0f7578208d1",
+    "9cd6204e7519",
+    "1513fd3f1504",
+    "8e4371976343",
+    "8b7b3e2acd78",
+    "d401665e23e4"
+   ],
+   "email": "sent to 1 address",
+   "tg_message_ids": [
+    19,
+    20
+   ]
   }
  },
  "posted": [
@@ -395,33 +462,77 @@
   "https://www.hotnigerianjobs.com/hotjobs/1011042/procurement-admin-officer-at-dios-dlite.html": "2026-12-23T22:04:29.447179+00:00",
   "https://www.hotnigerianjobs.com/hotjobs/1011019/member-experience-officer-at-chevron-employees-mul.html": "2026-12-23T22:04:31.019115+00:00",
   "https://www.hotnigerianjobs.com/hotjobs/1011017/accounts-officer-at-chevron-employees-multipurpose.html": "2026-12-23T22:04:32.593096+00:00",
-  "https://www.hotnigerianjobs.com/hotjobs/1011003/health-assistant-at-a-pharmacy-and-store.html": "2026-12-23T22:04:34.430588+00:00"
+  "https://www.hotnigerianjobs.com/hotjobs/1011003/health-assistant-at-a-pharmacy-and-store.html": "2026-12-23T22:04:34.430588+00:00",
+  "https://www.myjobmag.com/job/senior-finance-associate-black-pelican-group-6": "2026-12-24T07:42:07.854274+00:00",
+  "https://www.myjobmag.com/job/marketing-and-sales-manager-arqvera-homes-limited": "2026-12-24T07:42:09.089181+00:00",
+  "https://www.myjobmag.com/job/social-media-manager-and-digital-content-creator-harolen-systems": "2026-12-24T07:42:10.344801+00:00",
+  "https://www.myjobmag.com/job/mechanical-engineer-bnsl-limited": "2026-12-24T07:42:11.594306+00:00",
+  "https://www.myjobmag.com/job/business-development-pharmacist-agary-pharmaceutical-limited-11": "2026-12-24T07:42:12.844403+00:00",
+  "https://www.myjobmag.com/job/wealth-manager-kaizen-microfinance-bank": "2026-12-24T07:42:14.103828+00:00",
+  "https://www.myjobmag.com/job/medical-lab-scientist-chemistry-major-and-med-lab-tech-cypresshill-hospital-1": "2026-12-24T07:42:15.338545+00:00",
+  "https://www.myjobmag.com/job/accountant-and-hr-officer-virtual-nation": "2026-12-24T07:42:16.630537+00:00",
+  "https://www.myjobmag.com/job/sales-representative-hire-express-intl-ltd": "2026-12-24T07:42:17.879842+00:00",
+  "https://www.myjobmag.com/job/business-manager-accountant-corona-schools": "2026-12-24T07:42:19.130088+00:00",
+  "https://www.myjobmag.com/job/digital-and-performance-marketing-lead-whip-smart-service-providers-limited": "2026-12-24T07:42:20.373202+00:00",
+  "https://www.myjobmag.com/job/guest-service-agent-the-providence-hotel-1": "2026-12-24T07:42:21.569527+00:00",
+  "https://www.myjobmag.com/job/school-nurse-rainbow-educational-services-limited-5": "2026-12-24T07:42:22.818506+00:00",
+  "https://www.myjobmag.com/job/project-officer-agronomy-cohort-for-existential-emergency-relief": "2026-12-24T07:42:24.060940+00:00",
+  "https://www.myjobmag.com/job/team-lead-marketing-kaizen-microfinance-bank": "2026-12-24T07:42:25.343629+00:00",
+  "https://www.myjobmag.com/job/legal-associate-workatlas-consult-limited-1": "2026-12-24T07:42:26.591291+00:00",
+  "https://www.myjobmag.com/job/web-developer-virtual-nation-1": "2026-12-24T07:42:27.858909+00:00",
+  "https://www.myjobmag.com/job/tech-and-automation-specialist-virtual-nation": "2026-12-24T07:42:29.092815+00:00",
+  "https://www.myjobmag.com/job/machine-learning-engineer-virtual-nation-1": "2026-12-24T07:42:30.344097+00:00",
+  "https://www.myjobmag.com/job/animator-and-video-editor-virtual-nation": "2026-12-24T07:42:31.845715+00:00",
+  "https://www.myjobmag.com/job/immigration-writer-virtual-nation-1": "2026-12-24T07:42:33.083743+00:00",
+  "https://www.myjobmag.com/job/content-writer-virtual-nation-1": "2026-12-24T07:42:34.334515+00:00",
+  "https://www.myjobmag.com/job/search-engine-specialist-seo-geo-and-aeo-virtual-nation": "2026-12-24T07:42:35.576516+00:00",
+  "https://www.myjobmag.com/job/call-center-representative-odixcity-consulting-1": "2026-12-24T07:42:36.804517+00:00",
+  "https://www.myjobmag.com/job/dental-assistant-all-smiles-dental-clinic": "2026-12-24T07:42:38.054524+00:00",
+  "https://www.myjobmag.com/job/senior-lecturer-maduka-university": "2026-12-24T07:42:39.289455+00:00",
+  "https://www.myjobmag.com/jobs/fresh-jobs-at-dangote-32": "2026-12-24T07:42:40.584052+00:00",
+  "https://www.myjobmag.com/job/account-payable-officer-dangote-3": "2026-12-24T07:42:41.838622+00:00",
+  "https://www.myjobmag.com/job/deputy-head-of-finance-dct-gboko-and-okeplla-dangote": "2026-12-24T07:42:43.060933+00:00",
+  "https://www.myjobmag.com/job/sales-manager-sales-officer-dangote-1": "2026-12-24T07:42:44.344860+00:00",
+  "https://www.myjobmag.com/job/head-power-plant-dangote-10": "2026-12-24T07:42:45.581523+00:00",
+  "https://www.myjobmag.com/job/assistant-general-manager-process-engineering-dangote-2": "2026-12-24T07:42:46.820117+00:00",
+  "https://www.myjobmag.com/job/dredging-contracts-manager-dangote": "2026-12-24T07:42:48.052699+00:00",
+  "https://www.myjobmag.com/job/lead-operational-technology-and-data-dangote": "2026-12-24T07:42:49.299605+00:00",
+  "https://www.myjobmag.com/job/subject-teacher-corona-schools": "2026-12-24T07:42:50.553557+00:00",
+  "https://www.myjobmag.com/job/physics-tutor-teacher-taidob-college": "2026-12-24T07:42:51.789750+00:00",
+  "https://www.myjobmag.com/job/shop-assistant-1": "2026-12-24T07:42:53.027067+00:00",
+  "https://www.myjobmag.com/job/field-sales-executive-adamawa-borno-territory-troy-atlantic-limited": "2026-12-24T07:42:54.245464+00:00",
+  "https://www.myjobmag.com/job/secondary-humanities-teacher-igcse-rainbow-educational-services-limited": "2026-12-24T07:42:55.497312+00:00",
+  "https://www.myjobmag.com/job/accountant-pinecrest-healthcare-ltd": "2026-12-24T07:42:56.737243+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011358/eterra-technologies-limited-job-recruitment-6-posi.html": "2026-12-24T07:43:03.068591+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011377/call-center-representative-at-odixcity-consulting.html": "2026-12-24T07:43:04.791721+00:00",
+  "https://www.jobberman.com/listings/remote-email-mailbox-setup-assistant-task-based-pay-sales-commission-m0d7w6": "2026-12-24T07:43:11.723172+00:00",
+  "https://www.jobberman.com/listings/assistant-sales-manager-9kwzzp": "2026-12-24T07:43:13.070533+00:00"
  },
  "report": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sources": {
    "MyJobMag": {
-    "links": 61,
-    "read": 25,
-    "new": 24,
-    "with_deadline": 23,
-    "structured": 23,
+    "links": 67,
+    "read": 40,
+    "new": 40,
+    "with_deadline": 38,
+    "structured": 38,
     "error": ""
    },
    "Hot Nigerian Jobs": {
-    "links": 73,
-    "read": 13,
-    "new": 13,
-    "with_deadline": 11,
+    "links": 72,
+    "read": 2,
+    "new": 2,
+    "with_deadline": 2,
     "structured": 0,
     "error": ""
    },
    "Jobberman": {
     "links": 48,
-    "read": 0,
-    "new": 0,
-    "with_deadline": 0,
-    "structured": 0,
+    "read": 2,
+    "new": 1,
+    "with_deadline": 2,
+    "structured": 2,
     "error": ""
    },
    "Jobgurus": {
@@ -441,7 +552,8 @@
     "error": ""
    }
   },
-  "new": 37,
-  "open": 233
- }
+  "new": 43,
+  "open": 274
+ },
+ "wait_for": "12240743"
 }
