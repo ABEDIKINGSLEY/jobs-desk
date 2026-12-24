@@ -341,7 +341,7 @@ def parse_job_page(page, url, source):
             if m:
                 loc = re.split(r"(?i)\s+(?:application|deadline|closing|salary|job type|employment|experience|"
                                r"qualification|industry|date)\b", m.group(1))[0]
-                job["location"] = loc.strip(" ,.-")
+                job["location"] = tidy_location(loc.strip(" ,.-"))
                 break
         else:
             job["location"] = ""
@@ -482,9 +482,34 @@ def risk_of(job):
         reasons.append("applications go to a personal e-mail address")
     if VISA_RE.search(txt) and not job.get("company"):
         reasons.append("overseas job with no named employer")
-    if not job.get("company"):
+    if not job.get("company") and job.get("source") not in TRUSTED_BOARDS:
         reasons.append("no employer named")
     return ("check", "; ".join(reasons)) if reasons else ("", "")
+
+
+# Big boards that check employers themselves and often hide the name on purpose ("confidential").
+TRUSTED_BOARDS = {"Jobberman", "MyJobMag"}
+
+
+def tidy_location(loc):
+    """'Lagos, Lagos; Enugu, Enugu; ...; Adamawa, Ada' -> 'Lagos, Enugu and 5 more states'."""
+    if not loc:
+        return ""
+    places = []
+    for part in re.split(r"\s*[;|/]\s*", loc):
+        words = []
+        for w in [x.strip(" .-") for x in part.split(",") if x.strip(" .-")]:
+            lw = w.lower()
+            if any(lw == x.lower() or (2 <= len(lw) <= 4 and x.lower().startswith(lw)) for x in words):
+                continue                          # repeated ("Lagos, Lagos") or cut-off ("Adamawa, Ada")
+            words.append(w)
+        if words:
+            place = ", ".join(words)
+            if place.lower() not in [x.lower() for x in places]:
+                places.append(place)
+    if len(places) > 3:
+        return f"{places[0]}, {places[1]} and {len(places) - 2} more states"
+    return "; ".join(places)
 
 
 def norm(s):
@@ -499,6 +524,11 @@ def job_id(job):
 
 def collect(st):
     jobs = load_json(JOBS_FILE, {})
+    for j in jobs.values():                       # bring jobs saved by older versions up to date
+        if j.get("source") in TRUSTED_BOARDS and j.get("risk_reason") == "no employer named":
+            j["risk"], j["risk_reason"] = "", ""
+        if j.get("location"):
+            j["location"] = tidy_location(j["location"])
     today = today_lagos()
     report, new_ids = {}, []
     for src in SOURCES:
@@ -674,26 +704,37 @@ INTROS = ["Fresh job openings across Nigeria today, {d}.",
           "Hiring now in Nigeria: a selection of new roles for {d}."]
 
 
-def pick_for_post(jobs, new_ids):
+def pick_for_post(jobs, new_ids, st=None):
+    """Up to POST_TOP_N jobs: new today, plus any from the last 3 days not yet offered in a post.
+    Mixed across job sites (round-robin) and sectors, soonest closing first within each site."""
     today = today_lagos()
+    offered = (st or {}).get("offered", {})
+    recent = {jid for jid, j in jobs.items() if (j.get("first_seen") or "") >= (today - timedelta(days=3)).isoformat()}
     pool = []
-    for jid in new_ids:
+    for jid in list(dict.fromkeys(list(new_ids) + sorted(recent))):
         j = jobs.get(jid)
-        if not j or j.get("risk"):
+        if not j or jid in offered:
+            continue
+        if j.get("risk") and not (j.get("source") in TRUSTED_BOARDS and j.get("risk_reason") == "no employer named"):
             continue
         dl = parse_date(j.get("deadline"))
         if dl and (dl - today).days < MIN_DAYS_LEFT_FOR_POST:
             continue
         pool.append(j)
-    by_sector = {}
+    by_source = {}
     for j in sorted(pool, key=lambda j: (j.get("deadline") is None, j.get("deadline") or "", j["title"])):
-        by_sector.setdefault(j["sector"], []).append(j)
-    order = sorted(by_sector, key=lambda s: (s == "Other", -len(by_sector[s])))
-    picks = []
-    while len(picks) < POST_TOP_N and any(by_sector.values()):      # one per sector in turn, for variety
-        for s in order:
-            if by_sector[s] and len(picks) < POST_TOP_N:
-                picks.append(by_sector[s].pop(0))
+        by_source.setdefault(j["source"], []).append(j)
+    order = sorted(by_source, key=lambda s: -len(by_source[s]))
+    cap = max(2, -(-POST_TOP_N // max(1, len(order))) + 1)          # no single site dominates the post
+    picks, used_sectors, count = [], {}, {s: 0 for s in order}
+    while len(picks) < POST_TOP_N and any(by_source[s] and count[s] < cap for s in order):
+        for src in order:
+            if len(picks) >= POST_TOP_N or not by_source[src] or count[src] >= cap:
+                continue
+            lst = by_source[src]                 # prefer a sector not yet in the post
+            k = min(range(len(lst)), key=lambda i: (used_sectors.get(lst[i]["sector"], 0), lst[i]["sector"] == "Other", i))
+            j = lst.pop(k); picks.append(j); count[src] += 1
+            used_sectors[j["sector"]] = used_sectors.get(j["sector"], 0) + 1
     return picks
 
 
@@ -708,10 +749,11 @@ def build_post(picks, new_count, open_count, n=None):
     intro = INTROS[today.toordinal() % len(INTROS)].format(d=f"{today.day} {today:%B}", wd=f"{today:%A}")
     lines = [intro, ""]
     for i, j in enumerate(picks[:n], 1):
-        where = j.get("location") or j["state"]
-        who = f", {j['company']}" if j.get("company") else ""
+        where = tidy_location(j.get("location")) or j["state"]
+        title = re.sub(r"(?i)\s+job$", "", j["title"]).strip()
+        who = f", {j['company']}" if j.get("company") else (", employer confidential" if j.get("source") in TRUSTED_BOARDS else "")
         closes = f"Closes {short_date(j['deadline'])}." if j.get("deadline") else "Deadline not stated."
-        lines.append(f"{i}. {j['title']}{who} ({where}). {closes}")
+        lines.append(f"{i}. {title}{who} ({where}). {closes}")
         if INCLUDE_LINKS_IN_POST:
             lines.append(j["link"])
         lines.append("")
@@ -1102,7 +1144,7 @@ def run_daily():
     jobs, new_ids, report = collect(st)
     build_site(jobs)
     log(f"{len(new_ids)} new jobs, {len(jobs)} open on the website")
-    picks = pick_for_post(jobs, new_ids)
+    picks = pick_for_post(jobs, new_ids, st)
     if len(picks) < 3:
         mail = email_digest(jobs, new_ids, None, False) if (SEND_EMAIL_DIGEST and new_ids) else None
         tg_text(f"📰 {BRAND}: only {len(picks)} new jobs suitable for a post today, so no draft. The website still "
@@ -1128,6 +1170,11 @@ def run_daily():
     if SEND_EMAIL_DIGEST:
         d["email"] = email_digest(jobs, new_ids, img, True)
     st["drafts"][did] = d
+    off = st.setdefault("offered", {})
+    for j in picks[:n]:
+        off[j["id"]] = today_lagos().isoformat()
+    for k in [k for k, v in off.items() if v < (today_lagos() - timedelta(days=45)).isoformat()]:
+        off.pop(k)
     send_draft(st, d)
     backup_draft(d)
     st["wait_for"] = did
