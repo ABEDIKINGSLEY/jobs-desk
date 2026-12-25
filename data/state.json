@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802150,
+ "tg_offset": 108802152,
  "drafts": {
   "12232146": {
    "id": "12232146",
@@ -334,6 +334,73 @@
    "tg_message_ids": [
     25,
     26
+   ]
+  },
+  "12251124": {
+   "id": "12251124",
+   "post": "Hiring now in Nigeria: a selection of new roles for 25 December.\n\n1. Digital Growth and Creative Marketing Specialist, Hoppr Technologies Ltd (Lagos; Abuja; Remote). Closes 30 Dec.\nhttps://www.myjobmag.com/job/digital-growth-and-creative-marketing-specialist-hoppr-technologies-ltd\n\n2. 4 vacancies, Awka Millennium City Development Company Limited (Anambra). Closes 29 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011031/awka-millennium-city-development-company-limited-j.html\n\n3. Software Developer, employer confidential (Nigeria). Closes 12 Feb.\nhttps://www.jobberman.com/listings/software-developer-k72kdx\n\n4. Customer Service Representative, LBO Incorporation (Surulere, Lagos). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/customer-service-representative-job-at-lbo-incorporation\n\n5. Hotel Receptionist, Captain Residency Hotel (Sabo Yaba, Lagos). Closes 30 Dec.\nhttps://jobnow.ng/hotel-receptionist-at-captain-residency-hotel-3/\n\n6. Broadcast Presenter/Reporter, Rapid Broadcasting Network limited (Lagos). Closes 31 Dec.\nhttps://www.myjobmag.com/job/broadcast-presenter-reporter-rapid-broadcasting-network-limited\n\n7. Several vacancies, ABNL Limited (Akwa Ibom). Closes 29 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1010850/abnl-limited-job-recruitment.html\n\n8. Social Media Virtual Assistant, employer confidential (Remote). Closes 13 Feb.\nhttps://www.jobberman.com/listings/social-media-virtual-assistant-6qzw8j\n\n9. Logistics Specialist II, Scruples Resources Limited (Akwa Ibom). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/logistics-specialist-ii-job-at-scruples-resources-limited\n\n10. HSSE Manager, Max Migold Ltd (Lagos). Deadline not stated.\nhttps://jobnow.ng/hsse-manager-at-max-migold-ltd/\n\n41 new roles were added today. See all 464 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
+   "image": "docs/cards/12251124.png",
+   "created": "2026-12-25T11:24:39.389163+00:00",
+   "status": "pending",
+   "report": {
+    "MyJobMag": {
+     "links": 84,
+     "read": 40,
+     "new": 40,
+     "with_deadline": 36,
+     "structured": 36,
+     "error": ""
+    },
+    "Hot Nigerian Jobs": {
+     "links": 74,
+     "read": 1,
+     "new": 1,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobberman": {
+     "links": 48,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobgurus": {
+     "links": 30,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobnow": {
+     "links": 10,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    }
+   },
+   "flagged": 1,
+   "jobs": [
+    "d3a9afb4bc4b",
+    "f1c953bcbc46",
+    "f65cd0d8cd4d",
+    "77b5aff8d970",
+    "c65f162521fc",
+    "c5a07f97f47a",
+    "d930f805ad96",
+    "9f11cdd33411",
+    "7d6a03c18ca6",
+    "d834e90e99a8"
+   ],
+   "email": "sent to 1 address",
+   "tg_message_ids": [
+    29,
+    30
    ]
   }
  },
@@ -809,33 +876,74 @@
   "https://www.hotnigerianjobs.com/hotjobs/1011626/call-for-volunteer-consultants-at-ikore-internatio.html": "2026-12-25T07:43:11.495193+00:00",
   "https://www.jobberman.com/listings/travel-operations-specialist-6qzwwj": "2026-12-25T07:43:18.082552+00:00",
   "https://www.jobberman.com/listings/engineer-mechanical-er288z": "2026-12-25T07:43:19.577943+00:00",
-  "https://www.jobberman.com/listings/engineer-electrical-5pvnn2": "2026-12-25T07:43:20.943625+00:00"
+  "https://www.jobberman.com/listings/engineer-electrical-5pvnn2": "2026-12-25T07:43:20.943625+00:00",
+  "https://www.myjobmag.com/job/business-development-and-strategic-partnerships-manager-ultrahire": "2026-12-25T11:23:37.022518+00:00",
+  "https://www.myjobmag.com/job/bakery-operations-and-product-development-manager-ocakesions": "2026-12-25T11:23:38.181872+00:00",
+  "https://www.myjobmag.com/job/store-and-inventory-manager-corona-schools": "2026-12-25T11:23:39.865918+00:00",
+  "https://www.myjobmag.com/job/electrician-plc-technician-aeternum-resources-nigeria-limited": "2026-12-25T11:23:41.023818+00:00",
+  "https://www.myjobmag.com/job/business-manager-maritime-operations-and-regulatory-coordination": "2026-12-25T11:23:42.158945+00:00",
+  "https://www.myjobmag.com/job/gender-and-protection-officer-cohort-for-existential-emergency-relief": "2026-12-25T11:23:43.289834+00:00",
+  "https://www.myjobmag.com/job/primary-and-secondary-school-teachers-tiny-toes-academy-thriving-toes-school": "2026-12-25T11:23:44.442402+00:00",
+  "https://www.myjobmag.com/job/senior-building-engineer-ace-human-resources-consulting": "2026-12-25T11:23:45.579737+00:00",
+  "https://www.myjobmag.com/job/primary-school-teacher-ebelechukwu-group-of-schools": "2026-12-25T11:23:46.730680+00:00",
+  "https://www.myjobmag.com/job/digital-growth-and-creative-marketing-specialist-hoppr-technologies-ltd": "2026-12-25T11:23:47.862172+00:00",
+  "https://www.myjobmag.com/job/sales-account-officer-onitsha-bons-industries-limited-1": "2026-12-25T11:23:49.009521+00:00",
+  "https://www.myjobmag.com/job/global-sponsorship-and-partnerships-lead-greenplace-healthcare": "2026-12-25T11:23:50.124077+00:00",
+  "https://www.myjobmag.com/job/subject-tutors-on-camera-video-lessons-geography-verdantlayer-ltd": "2026-12-25T11:23:51.248251+00:00",
+  "https://www.myjobmag.com/job/finance-manager-ukah-bookkeeping-services": "2026-12-25T11:23:52.936132+00:00",
+  "https://www.myjobmag.com/job/financial-sales-representative-alheri-lending-company-limited": "2026-12-25T11:23:54.076598+00:00",
+  "https://www.myjobmag.com/jobs/job-roles-at-nasara-radio-98-5-fm": "2026-12-25T11:23:55.217296+00:00",
+  "https://www.myjobmag.com/job/head-of-programmes-and-news-nasara-radio-98-5-fm": "2026-12-25T11:23:56.350424+00:00",
+  "https://www.myjobmag.com/job/hod-lead-multimedia-politics-presenter-nasara-radio-98-5-fm": "2026-12-25T11:23:57.487374+00:00",
+  "https://www.myjobmag.com/job/multimedia-news-editor-nasara-radio-98-5-fm": "2026-12-25T11:23:58.627706+00:00",
+  "https://www.myjobmag.com/job/multimedia-programmes-producer-presenter-nasara-radio-98-5-fm": "2026-12-25T11:23:59.766387+00:00",
+  "https://www.myjobmag.com/job/multimedia-politics-presenter-nasara-radio-98-5-fm": "2026-12-25T11:24:00.900482+00:00",
+  "https://www.myjobmag.com/job/multimedia-on-air-personality-oap-nasara-radio-98-5-fm": "2026-12-25T11:24:02.037508+00:00",
+  "https://www.myjobmag.com/job/programme-producer-nasara-radio-98-5-fm": "2026-12-25T11:24:03.196440+00:00",
+  "https://www.myjobmag.com/job/head-of-new-media-social-digital-nasara-radio-98-5-fm": "2026-12-25T11:24:04.357313+00:00",
+  "https://www.myjobmag.com/job/new-media-assistant-nasara-radio-98-5-fm": "2026-12-25T11:24:05.497775+00:00",
+  "https://www.myjobmag.com/job/head-of-engineering-nasara-radio-98-5-fm": "2026-12-25T11:24:06.630146+00:00",
+  "https://www.myjobmag.com/job/engineering-assistant-nasara-radio-98-5-fm": "2026-12-25T11:24:07.766792+00:00",
+  "https://www.myjobmag.com/job/technician-nasara-radio-98-5-fm": "2026-12-25T11:24:08.889286+00:00",
+  "https://www.myjobmag.com/job/head-of-marketing-nasara-radio-98-5-fm": "2026-12-25T11:24:10.020307+00:00",
+  "https://www.myjobmag.com/job/client-relationship-officer-nasara-radio-98-5-fm": "2026-12-25T11:24:11.143814+00:00",
+  "https://www.myjobmag.com/job/head-of-administration-and-finance-nasara-radio-98-5-fm": "2026-12-25T11:24:12.282605+00:00",
+  "https://www.myjobmag.com/job/administrative-assistant-nasara-radio-98-5-fm": "2026-12-25T11:24:13.439452+00:00",
+  "https://www.myjobmag.com/jobs/job-offers-at-onpoint-gist": "2026-12-25T11:24:14.574249+00:00",
+  "https://www.myjobmag.com/job/administrative-officer-secretary-onpoint-gist": "2026-12-25T11:24:15.761315+00:00",
+  "https://www.myjobmag.com/job/lead-presenter-host-onpoint-gist": "2026-12-25T11:24:16.893305+00:00",
+  "https://www.myjobmag.com/job/digital-media-social-media-manager-onpoint-gist": "2026-12-25T11:24:18.035392+00:00",
+  "https://www.myjobmag.com/job/researcher-scriptwriter-onpoint-gist": "2026-12-25T11:24:19.171122+00:00",
+  "https://www.myjobmag.com/job/construction-manager-traverse-energy-services-limited": "2026-12-25T11:24:20.292727+00:00",
+  "https://www.myjobmag.com/job/crs-teacher-grace-court-schools-3": "2026-12-25T11:24:21.416574+00:00",
+  "https://www.myjobmag.com/job/digital-media-manager": "2026-12-25T11:24:22.567886+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011627/seasons-greetings-from-hotnigerianjobscom.html": "2026-12-25T11:24:28.314836+00:00"
  },
  "report": {
   "date": "2026-12-25",
   "sources": {
    "MyJobMag": {
-    "links": 78,
-    "read": 46,
-    "new": 45,
-    "with_deadline": 40,
-    "structured": 40,
+    "links": 84,
+    "read": 40,
+    "new": 40,
+    "with_deadline": 36,
+    "structured": 36,
     "error": ""
    },
    "Hot Nigerian Jobs": {
     "links": 74,
     "read": 1,
     "new": 1,
-    "with_deadline": 1,
+    "with_deadline": 0,
     "structured": 0,
     "error": ""
    },
    "Jobberman": {
     "links": 48,
-    "read": 3,
-    "new": 2,
-    "with_deadline": 3,
-    "structured": 3,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
+    "structured": 0,
     "error": ""
    },
    "Jobgurus": {
@@ -855,8 +963,8 @@
     "error": ""
    }
   },
-  "new": 48,
-  "open": 423
+  "new": 41,
+  "open": 464
  },
  "offered": {
   "3a17a1e6a32d": "2026-12-24",
@@ -878,6 +986,17 @@
   "6a95f4bb468d": "2026-12-25",
   "4fda3797dd34": "2026-12-25",
   "803ea63d2eb3": "2026-12-25",
-  "495d3c655963": "2026-12-25"
- }
+  "495d3c655963": "2026-12-25",
+  "d3a9afb4bc4b": "2026-12-25",
+  "f1c953bcbc46": "2026-12-25",
+  "f65cd0d8cd4d": "2026-12-25",
+  "77b5aff8d970": "2026-12-25",
+  "c65f162521fc": "2026-12-25",
+  "c5a07f97f47a": "2026-12-25",
+  "d930f805ad96": "2026-12-25",
+  "9f11cdd33411": "2026-12-25",
+  "7d6a03c18ca6": "2026-12-25",
+  "d834e90e99a8": "2026-12-25"
+ },
+ "wait_for": "12251124"
 }
