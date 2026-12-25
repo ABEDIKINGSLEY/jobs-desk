@@ -268,6 +268,73 @@
     22,
     23
    ]
+  },
+  "12250743": {
+   "id": "12250743",
+   "post": "Hiring now in Nigeria: a selection of new roles for 25 December.\n\n1. Van Driver, VanRentalsNG (Lagos). Closes 28 Dec.\nhttps://www.myjobmag.com/job/van-driver-vanrentalsng\n\n2. 3 vacancies, Palace Workers Solutions (Lagos). Closes 29 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011036/palace-workers-solutions-job-recruitment-3-positio.html\n\n3. Customer Service Representative, employer confidential (Nigeria). Closes 6 Jan.\nhttps://www.jobberman.com/listings/customer-service-representative-5pgwvg\n\n4. Administrative Officer, Ashwal Special (Ibadan, Oyo). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/administrative-officer-job-at-ashwal-special\n\n5. Front Desk Officer – Health Information Management (HIM), Lily Hospitals Limited (Warri, Delta). Closes 31 Jan.\nhttps://jobnow.ng/front-desk-officer-health-information-management-him-at-lily-hospitals-limited/\n\n6. Customer Relations Officer, iCare Clinics (Oyo). Closes 30 Dec.\nhttps://www.myjobmag.com/job/customer-relations-officer-icare-clinics-2\n\n7. 4 vacancies, Vitafoam Nigeria Plc (Lagos). Closes 29 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011070/vitafoam-nigeria-plc-job-recruitment-4-positions.html\n\n8. Graphic Designer & Video Editor, employer confidential (Nigeria). Closes 26 Jan.\nhttps://www.jobberman.com/listings/graphic-designer-video-editor-7jgrjq\n\n9. Bank Teller, G-resource Limited (Delta and Edo). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/bank-teller-job-at-g-resource-limited\n\n10. Business Transformation Analyst, Advancly (Lagos). Deadline not stated.\nhttps://jobnow.ng/business-transformation-analyst-at-advancly/\n\n48 new roles were added today. See all 423 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
+   "image": "docs/cards/12250743.png",
+   "created": "2026-12-25T07:43:28.650326+00:00",
+   "status": "pending",
+   "report": {
+    "MyJobMag": {
+     "links": 78,
+     "read": 46,
+     "new": 45,
+     "with_deadline": 40,
+     "structured": 40,
+     "error": ""
+    },
+    "Hot Nigerian Jobs": {
+     "links": 74,
+     "read": 1,
+     "new": 1,
+     "with_deadline": 1,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobberman": {
+     "links": 48,
+     "read": 3,
+     "new": 2,
+     "with_deadline": 3,
+     "structured": 3,
+     "error": ""
+    },
+    "Jobgurus": {
+     "links": 30,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobnow": {
+     "links": 10,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    }
+   },
+   "flagged": 1,
+   "jobs": [
+    "ef2ffcdd74fd",
+    "793f6d454bc3",
+    "db8957a28843",
+    "ff10e5ec46a0",
+    "0ff926a06fee",
+    "8132c6ea4339",
+    "6a95f4bb468d",
+    "4fda3797dd34",
+    "803ea63d2eb3",
+    "495d3c655963"
+   ],
+   "email": "sent to 1 address",
+   "tg_message_ids": [
+    25,
+    26
+   ]
   }
  },
  "posted": [
@@ -692,54 +759,104 @@
   "https://jobnow.ng/help-desk-officer-at-eko-maintenance-limited-3/": "2026-12-24T21:05:14.022764+00:00",
   "https://jobnow.ng/customer-service-representative-at-ascentech-services-limited/": "2026-12-24T21:05:15.131851+00:00",
   "https://jobnow.ng/hotel-receptionist-at-captain-residency-hotel-3/": "2026-12-24T21:05:16.227621+00:00",
-  "https://jobnow.ng/customer-service-representative-at-a-reputable-commercial-bank-kennedia-consulting-limited-kcl-2-openings/": "2026-12-24T21:05:17.333296+00:00"
+  "https://jobnow.ng/customer-service-representative-at-a-reputable-commercial-bank-kennedia-consulting-limited-kcl-2-openings/": "2026-12-24T21:05:17.333296+00:00",
+  "https://www.myjobmag.com/jobs/teaching-role-at-shirleys-treasures-schools-1": "2026-12-25T07:42:09.704919+00:00",
+  "https://www.myjobmag.com/job/store-keeper-enugu-bons-industries-limited-1": "2026-12-25T07:42:10.941309+00:00",
+  "https://www.myjobmag.com/job/deputy-head-contract-cleaning-teknokleen": "2026-12-25T07:42:12.183452+00:00",
+  "https://www.myjobmag.com/job/head-of-sales-ace-realtors-and-facility-managers-limited-8": "2026-12-25T07:42:13.409990+00:00",
+  "https://www.myjobmag.com/job/security-guard-security-officer-gwagwalada-crystal-thorpe": "2026-12-25T07:42:14.651250+00:00",
+  "https://www.myjobmag.com/job/mathematics-tutor-greenland-hall-2": "2026-12-25T07:42:15.892629+00:00",
+  "https://www.myjobmag.com/job/registered-nurse-crystal-thorpe-1": "2026-12-25T07:42:17.171893+00:00",
+  "https://www.myjobmag.com/job/hostel-supervisor-sinoma-njzc-international-construction-ltd": "2026-12-25T07:42:18.404865+00:00",
+  "https://www.myjobmag.com/job/accounts-officer-igando-ekini-white-tulip-consulting-limited": "2026-12-25T07:42:19.638143+00:00",
+  "https://www.myjobmag.com/job/safety-officer-aeternum-resources-nigeria-limited": "2026-12-25T07:42:20.880028+00:00",
+  "https://www.myjobmag.com/job/engineering-assistant-aeternum-resources-nigeria-limited": "2026-12-25T07:42:22.145553+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-dangote-92": "2026-12-25T07:42:23.406725+00:00",
+  "https://www.myjobmag.com/job/procurement-officer-local-dangote": "2026-12-25T07:42:24.651873+00:00",
+  "https://www.myjobmag.com/job/procurement-officer-import-dangote": "2026-12-25T07:42:25.886004+00:00",
+  "https://www.myjobmag.com/jobs/latest-jobs-at-slb-8": "2026-12-25T07:42:27.201013+00:00",
+  "https://www.myjobmag.com/job/completions-job-delivery-lead-slb": "2026-12-25T07:42:28.432990+00:00",
+  "https://www.myjobmag.com/job/completions-field-specialist-slb": "2026-12-25T07:42:29.698783+00:00",
+  "https://www.myjobmag.com/job/renaissance-africa-energy-company-limited-2027-internship-programme-renaissance-africa-energy-company-limited": "2026-12-25T07:42:30.958944+00:00",
+  "https://www.myjobmag.com/job/cloud-infrastructure-engineer-technical-support-engineer-assistant-focusplate-studios": "2026-12-25T07:42:32.183090+00:00",
+  "https://www.myjobmag.com/job/junior-technical-and-sales-support-officer-commercial-layers-feed-avenue-ltd": "2026-12-25T07:42:33.426310+00:00",
+  "https://www.myjobmag.com/job/sales-executives-inguest-global-partners-limited": "2026-12-25T07:42:34.698832+00:00",
+  "https://www.myjobmag.com/job/tv-reporters-business-day-newspaper": "2026-12-25T07:42:35.942877+00:00",
+  "https://www.myjobmag.com/job/broadcast-presenter-reporter-rapid-broadcasting-network-limited": "2026-12-25T07:42:37.194250+00:00",
+  "https://www.myjobmag.com/jobs/teachers-at-learn-with-ease-islamic-academy": "2026-12-25T07:42:38.440093+00:00",
+  "https://www.myjobmag.com/job/mathematics-teacher-learn-with-ease-islamic-academy": "2026-12-25T07:42:39.695201+00:00",
+  "https://www.myjobmag.com/job/english-language-teacher-learn-with-ease-islamic-academy": "2026-12-25T07:42:40.935715+00:00",
+  "https://www.myjobmag.com/jobs/teachers-at-muksfar-lilies-and-oasis-college": "2026-12-25T07:42:42.185628+00:00",
+  "https://www.myjobmag.com/job/experienced-primary-school-teacher-primary-5-muksfar-lilies-and-oasis-college-2": "2026-12-25T07:42:43.430320+00:00",
+  "https://www.myjobmag.com/job/business-studies-economics-teacher-muksfar-lilies-and-oasis-college-2": "2026-12-25T07:42:44.658607+00:00",
+  "https://www.myjobmag.com/job/english-language-lit-in-english-teacher-muksfar-lilies-and-oasis-college-2": "2026-12-25T07:42:45.899411+00:00",
+  "https://www.myjobmag.com/job/government-civic-education-teacher-muksfar-lilies-and-oasis-college-2": "2026-12-25T07:42:47.153325+00:00",
+  "https://www.myjobmag.com/job/physics-teacher-muksfar-lilies-and-oasis-college-2": "2026-12-25T07:42:48.395277+00:00",
+  "https://www.myjobmag.com/jobs/latest-jobs-at-rock-fm-92-3-jalingo": "2026-12-25T07:42:49.645774+00:00",
+  "https://www.myjobmag.com/job/multitask-journalists-on-air-personalities-oaps-manchester-international-school": "2026-12-25T07:42:50.888420+00:00",
+  "https://www.myjobmag.com/job/english-language-presenter-manchester-international-school": "2026-12-25T07:42:52.156208+00:00",
+  "https://www.myjobmag.com/job/hausa-language-presenter-manchester-international-school": "2026-12-25T07:42:53.384117+00:00",
+  "https://www.myjobmag.com/job/pidgin-english-presenter-manchester-international-school": "2026-12-25T07:42:54.619628+00:00",
+  "https://www.myjobmag.com/job/jukun-language-presenter-manchester-international-school": "2026-12-25T07:42:55.852581+00:00",
+  "https://www.myjobmag.com/job/tiv-language-presenter-manchester-international-school": "2026-12-25T07:42:57.110285+00:00",
+  "https://www.myjobmag.com/job/kuteb-language-presenter-manchester-international-school": "2026-12-25T07:42:58.341822+00:00",
+  "https://www.myjobmag.com/job/transmission-engineer-manchester-international-school": "2026-12-25T07:42:59.730278+00:00",
+  "https://www.myjobmag.com/job/hausa-on-air-personality-manchester-international-school": "2026-12-25T07:43:00.951741+00:00",
+  "https://www.myjobmag.com/job/background-check-officer-whip-smart-service-providers-limited-2": "2026-12-25T07:43:02.182698+00:00",
+  "https://www.myjobmag.com/job/laboratory-assistant-aeternum-resources-nigeria-limited": "2026-12-25T07:43:03.420180+00:00",
+  "https://www.myjobmag.com/job/head-of-human-resources-ideas-house": "2026-12-25T07:43:04.687667+00:00",
+  "https://www.myjobmag.com/job/yellow-machine-operator-x4-aeternum-resources-nigeria-limited": "2026-12-25T07:43:05.948326+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011626/call-for-volunteer-consultants-at-ikore-internatio.html": "2026-12-25T07:43:11.495193+00:00",
+  "https://www.jobberman.com/listings/travel-operations-specialist-6qzwwj": "2026-12-25T07:43:18.082552+00:00",
+  "https://www.jobberman.com/listings/engineer-mechanical-er288z": "2026-12-25T07:43:19.577943+00:00",
+  "https://www.jobberman.com/listings/engineer-electrical-5pvnn2": "2026-12-25T07:43:20.943625+00:00"
  },
  "report": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sources": {
    "MyJobMag": {
-    "links": 61,
-    "read": 38,
-    "new": 38,
-    "with_deadline": 37,
-    "structured": 36,
+    "links": 78,
+    "read": 46,
+    "new": 45,
+    "with_deadline": 40,
+    "structured": 40,
     "error": ""
    },
    "Hot Nigerian Jobs": {
-    "links": 73,
-    "read": 54,
-    "new": 52,
-    "with_deadline": 34,
+    "links": 74,
+    "read": 1,
+    "new": 1,
+    "with_deadline": 1,
     "structured": 0,
     "error": ""
    },
    "Jobberman": {
     "links": 48,
-    "read": 1,
-    "new": 1,
-    "with_deadline": 1,
-    "structured": 1,
+    "read": 3,
+    "new": 2,
+    "with_deadline": 3,
+    "structured": 3,
     "error": ""
    },
    "Jobgurus": {
     "links": 30,
-    "read": 2,
-    "new": 2,
+    "read": 0,
+    "new": 0,
     "with_deadline": 0,
     "structured": 0,
     "error": ""
    },
    "Jobnow": {
     "links": 10,
-    "read": 10,
-    "new": 10,
-    "with_deadline": 10,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
     "structured": 0,
     "error": ""
    }
   },
-  "new": 103,
-  "open": 377
+  "new": 48,
+  "open": 423
  },
  "offered": {
   "3a17a1e6a32d": "2026-12-24",
@@ -751,6 +868,17 @@
   "800696f03b7b": "2026-12-24",
   "68515216274a": "2026-12-24",
   "0eab8c0b859d": "2026-12-24",
-  "4d27c59a75f6": "2026-12-24"
- }
+  "4d27c59a75f6": "2026-12-24",
+  "ef2ffcdd74fd": "2026-12-25",
+  "793f6d454bc3": "2026-12-25",
+  "db8957a28843": "2026-12-25",
+  "ff10e5ec46a0": "2026-12-25",
+  "0ff926a06fee": "2026-12-25",
+  "8132c6ea4339": "2026-12-25",
+  "6a95f4bb468d": "2026-12-25",
+  "4fda3797dd34": "2026-12-25",
+  "803ea63d2eb3": "2026-12-25",
+  "495d3c655963": "2026-12-25"
+ },
+ "wait_for": "12250743"
 }
