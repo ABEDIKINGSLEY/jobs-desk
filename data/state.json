@@ -402,6 +402,73 @@
     29,
     30
    ]
+  },
+  "12260733": {
+   "id": "12260733",
+   "post": "Fresh job openings across Nigeria today, 26 December.\n\n1. Account Manager, Ideas House (Lagos). Closes 31 Dec.\nhttps://www.myjobmag.com/job/account-manager-ideas-house-1\n\n2. 3 vacancies, Recruitmentbod Services (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011310/recruitmentbod-services-job-recruitment-3-position.html\n\n3. Travel Operations Specialist, employer confidential (Nigeria). Closes 7 Feb.\nhttps://www.jobberman.com/listings/travel-packages-tours-visa-specialist-plus-flight-ticketing-x8xn7w\n\n4. Graphic Designer, Prime University (Abuja (FCT)). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/graphic-designer-job-at-prime-university\n\n5. Several vacancies, EKO Hotels & Suites (Victoria Island, Lagos). Closes 30 Dec.\nhttps://jobnow.ng/latest-jobs-at-eko-hotels-suites/\n\n6. Double Qualified Nurse, Homa Clinic & Maternity Home (Ogun). Closes 31 Dec.\nhttps://www.myjobmag.com/job/double-qualified-nurse-homa-clinic-maternity-home\n\n7. 3 vacancies, Neovarsity Africa (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011318/neovarsity-africa-job-recruitment-3-positions.html\n\n8. HR/ Administrative Manager, employer confidential (Nigeria). Closes 13 Feb.\nhttps://www.jobberman.com/listings/hr-administrative-manager-k72knx\n\n9. Procurement and Logistics Officer, Dispute Resolution and Development Initiative (Kano). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/procurement-and-logistics-officer-job-at-dispute-resolution-and-development-initiative\n\n10. IT Product Manager/Director, Speedaf Nigeria Limited (Lagos). Deadline not stated.\nhttps://jobnow.ng/it-product-manager-director-at-speedaf-nigeria-limited/\n\n62 new roles were added today. See all 525 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
+   "image": "docs/cards/12260733.png",
+   "created": "2026-12-26T07:33:46.367637+00:00",
+   "status": "pending",
+   "report": {
+    "MyJobMag": {
+     "links": 131,
+     "read": 60,
+     "new": 59,
+     "with_deadline": 51,
+     "structured": 51,
+     "error": ""
+    },
+    "Hot Nigerian Jobs": {
+     "links": 74,
+     "read": 2,
+     "new": 2,
+     "with_deadline": 2,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobberman": {
+     "links": 48,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobgurus": {
+     "links": 29,
+     "read": 1,
+     "new": 1,
+     "with_deadline": 1,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobnow": {
+     "links": 10,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    }
+   },
+   "flagged": 1,
+   "jobs": [
+    "880f977a33a6",
+    "0e141f0421f0",
+    "ac5ee9696efd",
+    "c0cf613962c7",
+    "eae63c0c9a52",
+    "f899fe4fa9a5",
+    "7b3efd3410be",
+    "b2e8d42e1508",
+    "cba3916a21d1",
+    "27670155c69b"
+   ],
+   "email": "sent to 1 address",
+   "tg_message_ids": [
+    32,
+    33
+   ]
   }
  },
  "posted": [
@@ -924,24 +991,87 @@
   "https://www.myjobmag.com/job/construction-manager-traverse-energy-services-limited": "2026-12-25T11:24:20.292727+00:00",
   "https://www.myjobmag.com/job/crs-teacher-grace-court-schools-3": "2026-12-25T11:24:21.416574+00:00",
   "https://www.myjobmag.com/job/digital-media-manager": "2026-12-25T11:24:22.567886+00:00",
-  "https://www.hotnigerianjobs.com/hotjobs/1011627/seasons-greetings-from-hotnigerianjobscom.html": "2026-12-25T11:24:28.314836+00:00"
+  "https://www.hotnigerianjobs.com/hotjobs/1011627/seasons-greetings-from-hotnigerianjobscom.html": "2026-12-25T11:24:28.314836+00:00",
+  "https://www.myjobmag.com/job/chief-operating-officer-coo-8": "2026-12-26T07:32:13.264464+00:00",
+  "https://www.myjobmag.com/job/water-line-production-manager-viju-industries-nigeria-limited-1": "2026-12-26T07:32:14.396112+00:00",
+  "https://www.myjobmag.com/job/sales-account-officer-onitsha-bons-industries-limited-2": "2026-12-26T07:32:15.595908+00:00",
+  "https://www.myjobmag.com/job/project-manager-civil-and-structural-engineering-ieng-nigeria": "2026-12-26T07:32:17.259215+00:00",
+  "https://www.myjobmag.com/job/sales-account-officer-lagos-bons-industries-limited-2": "2026-12-26T07:32:18.418256+00:00",
+  "https://www.myjobmag.com/job/business-development-manager-melsw-limited-1": "2026-12-26T07:32:19.539030+00:00",
+  "https://www.myjobmag.com/job/talent-manager-m-p-infrastructure-limited-1": "2026-12-26T07:32:20.674280+00:00",
+  "https://www.myjobmag.com/job/chemistry-tutor-greenland-hall-2": "2026-12-26T07:32:21.818983+00:00",
+  "https://www.myjobmag.com/job/front-desk-officer-sinoma-njzc-international-construction-ltd": "2026-12-26T07:32:22.967769+00:00",
+  "https://www.myjobmag.com/job/regional-sales-managers-inguest-global-partners-limited": "2026-12-26T07:32:24.125177+00:00",
+  "https://www.myjobmag.com/job/publisher-outreach-and-link-building-specialist-virtual-nation": "2026-12-26T07:32:25.803329+00:00",
+  "https://www.myjobmag.com/job/head-of-business-development-debyl-limited-2": "2026-12-26T07:32:26.981772+00:00",
+  "https://www.myjobmag.com/job/administrative-officer-geoplex-drillteq-limited-nigeria": "2026-12-26T07:32:28.107370+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-aerovista-agency-limited": "2026-12-26T07:32:29.246836+00:00",
+  "https://www.myjobmag.com/job/secretary-office-assistant-aerovista-agency-limited": "2026-12-26T07:32:30.399859+00:00",
+  "https://www.myjobmag.com/job/travel-consultant-aerovista-agency-limited": "2026-12-26T07:32:32.125968+00:00",
+  "https://www.myjobmag.com/job/ticketing-officer-aerovista-agency-limited": "2026-12-26T07:32:33.274786+00:00",
+  "https://www.myjobmag.com/job/ui-ux-designer-aerovista-agency-limited": "2026-12-26T07:32:34.418158+00:00",
+  "https://www.myjobmag.com/job/hr-coo-aerovista-agency-limited": "2026-12-26T07:32:35.554461+00:00",
+  "https://www.myjobmag.com/job/receptionist-aerovista-agency-limited": "2026-12-26T07:32:36.699589+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-eastern-and-western-hospital": "2026-12-26T07:32:37.845148+00:00",
+  "https://www.myjobmag.com/job/nurse-eastern-western-hospital-5": "2026-12-26T07:32:38.999578+00:00",
+  "https://www.myjobmag.com/job/front-desk-officer-eastern-western-hospital-6": "2026-12-26T07:32:40.145376+00:00",
+  "https://www.myjobmag.com/job/marine-specialist-wts-energy": "2026-12-26T07:32:41.282862+00:00",
+  "https://www.myjobmag.com/job/social-media-executive-fitplus-healthcare": "2026-12-26T07:32:42.954042+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-castel-resources-consultancy-limited-2": "2026-12-26T07:32:44.110691+00:00",
+  "https://www.myjobmag.com/job/operations-manager-castel-resources-consultancy-limited": "2026-12-26T07:32:45.271935+00:00",
+  "https://www.myjobmag.com/job/cctv-technician-castel-resources-consultancy-limited": "2026-12-26T07:32:46.412926+00:00",
+  "https://www.myjobmag.com/job/marketer-castel-resources-consultancy-limited": "2026-12-26T07:32:47.580900+00:00",
+  "https://www.myjobmag.com/job/business-development-manager-bdm-castel-resources-consultancy-limited": "2026-12-26T07:32:49.286530+00:00",
+  "https://www.myjobmag.com/job/credit-sales-officer-castel-resources-consultancy-limited": "2026-12-26T07:32:50.424740+00:00",
+  "https://www.myjobmag.com/job/senior-sales-consultant-castel-resources-consultancy-limited": "2026-12-26T07:32:51.597536+00:00",
+  "https://www.myjobmag.com/job/legal-officer-the-concept-group-3": "2026-12-26T07:32:52.744087+00:00",
+  "https://www.myjobmag.com/job/broker-sales-executive-investment-rosabon-financial-services": "2026-12-26T07:32:53.869166+00:00",
+  "https://www.myjobmag.com/job/internal-auditor-gilbert-igweka-global-concept-nigeria-limited": "2026-12-26T07:32:55.014919+00:00",
+  "https://www.myjobmag.com/job/inventory-officer-leam-consulting-limited-13": "2026-12-26T07:32:56.145796+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-e-terra-technologies-limited-2": "2026-12-26T07:32:57.285094+00:00",
+  "https://www.myjobmag.com/job/internal-auditor-e-terra-technologies-limited-1": "2026-12-26T07:32:58.468807+00:00",
+  "https://www.myjobmag.com/job/podcaster-and-communications-officer-e-terra-technologies-limited": "2026-12-26T07:32:59.614442+00:00",
+  "https://www.myjobmag.com/job/front-desk-and-customer-service-officer-e-terra-technologies-limited": "2026-12-26T07:33:01.282745+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-renaissance-africa-energy-company-limited-9": "2026-12-26T07:33:02.412755+00:00",
+  "https://www.myjobmag.com/job/enhanced-problem-solving-engineer-renaissance-africa-energy-company-limited": "2026-12-26T07:33:03.541625+00:00",
+  "https://www.myjobmag.com/job/forecasting-coordinator-production-forecasting-and-planning-engineer-renaissance-africa-energy-company-limited": "2026-12-26T07:33:04.709990+00:00",
+  "https://www.myjobmag.com/job/mid-level-tax-associate-human-edge-consulting": "2026-12-26T07:33:05.906989+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-borderlesshr-2": "2026-12-26T07:33:07.028962+00:00",
+  "https://www.myjobmag.com/job/business-development-executive-borderlesshr": "2026-12-26T07:33:08.745603+00:00",
+  "https://www.myjobmag.com/job/sales-executive-borderlesshr": "2026-12-26T07:33:09.904918+00:00",
+  "https://www.myjobmag.com/job/driver-borderlesshr-1": "2026-12-26T07:33:11.047805+00:00",
+  "https://www.myjobmag.com/job/hr-officer-westcare-specialist-hospital-2": "2026-12-26T07:33:12.195014+00:00",
+  "https://www.myjobmag.com/job/general-manager-production-dangote-10": "2026-12-26T07:33:13.353062+00:00",
+  "https://www.myjobmag.com/jobs/latest-jobs-at-newglobe-11": "2026-12-26T07:33:14.496632+00:00",
+  "https://www.myjobmag.com/job/digital-journalist-newglobe-7": "2026-12-26T07:33:15.632943+00:00",
+  "https://www.myjobmag.com/job/technical-advisor-bayelsa-newglobe": "2026-12-26T07:33:17.278602+00:00",
+  "https://www.myjobmag.com/job/supervisor-schools-newglobe-16": "2026-12-26T07:33:18.426528+00:00",
+  "https://www.myjobmag.com/job/financial-accountant-guinea-3": "2026-12-26T07:33:19.568902+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-great-heights-academy-1": "2026-12-26T07:33:20.740348+00:00",
+  "https://www.myjobmag.com/job/shop-attendant-great-heights-academy": "2026-12-26T07:33:21.882039+00:00",
+  "https://www.myjobmag.com/job/pastry-chef-great-heights-academy": "2026-12-26T07:33:23.601091+00:00",
+  "https://www.myjobmag.com/job/mathematics-teacher-great-heights-academy": "2026-12-26T07:33:24.727118+00:00",
+  "https://www.myjobmag.com/job/phonics-teacher-great-heights-academy": "2026-12-26T07:33:25.850487+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011631/renaissance-african-energy-company-limited-interns.html": "2026-12-26T07:33:32.087764+00:00",
+  "https://www.hotnigerianjobs.com/hotjobs/1011628/renaissance-african-energy-company-2027-internship.html": "2026-12-26T07:33:34.219628+00:00",
+  "https://www.jobgurus.com.ng/jobs/view/job-openings-at-tv-deluxe-global": "2026-12-26T07:33:42.473895+00:00"
  },
  "report": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sources": {
    "MyJobMag": {
-    "links": 84,
-    "read": 40,
-    "new": 40,
-    "with_deadline": 36,
-    "structured": 36,
+    "links": 131,
+    "read": 60,
+    "new": 59,
+    "with_deadline": 51,
+    "structured": 51,
     "error": ""
    },
    "Hot Nigerian Jobs": {
     "links": 74,
-    "read": 1,
-    "new": 1,
-    "with_deadline": 0,
+    "read": 2,
+    "new": 2,
+    "with_deadline": 2,
     "structured": 0,
     "error": ""
    },
@@ -954,10 +1084,10 @@
     "error": ""
    },
    "Jobgurus": {
-    "links": 30,
-    "read": 0,
-    "new": 0,
-    "with_deadline": 0,
+    "links": 29,
+    "read": 1,
+    "new": 1,
+    "with_deadline": 1,
     "structured": 0,
     "error": ""
    },
@@ -970,8 +1100,8 @@
     "error": ""
    }
   },
-  "new": 41,
-  "open": 464
+  "new": 62,
+  "open": 525
  },
  "offered": {
   "3a17a1e6a32d": "2026-12-24",
@@ -1003,6 +1133,17 @@
   "d930f805ad96": "2026-12-25",
   "9f11cdd33411": "2026-12-25",
   "7d6a03c18ca6": "2026-12-25",
-  "d834e90e99a8": "2026-12-25"
- }
+  "d834e90e99a8": "2026-12-25",
+  "880f977a33a6": "2026-12-26",
+  "0e141f0421f0": "2026-12-26",
+  "ac5ee9696efd": "2026-12-26",
+  "c0cf613962c7": "2026-12-26",
+  "eae63c0c9a52": "2026-12-26",
+  "f899fe4fa9a5": "2026-12-26",
+  "7b3efd3410be": "2026-12-26",
+  "b2e8d42e1508": "2026-12-26",
+  "cba3916a21d1": "2026-12-26",
+  "27670155c69b": "2026-12-26"
+ },
+ "wait_for": "12260733"
 }
