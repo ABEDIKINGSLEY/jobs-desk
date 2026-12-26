@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802153,
+ "tg_offset": 108802154,
  "drafts": {
   "12232146": {
    "id": "12232146",
@@ -408,7 +408,7 @@
    "post": "Fresh job openings across Nigeria today, 26 December.\n\n1. Account Manager, Ideas House (Lagos). Closes 31 Dec.\nhttps://www.myjobmag.com/job/account-manager-ideas-house-1\n\n2. 3 vacancies, Recruitmentbod Services (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011310/recruitmentbod-services-job-recruitment-3-position.html\n\n3. Travel Operations Specialist, employer confidential (Nigeria). Closes 7 Feb.\nhttps://www.jobberman.com/listings/travel-packages-tours-visa-specialist-plus-flight-ticketing-x8xn7w\n\n4. Graphic Designer, Prime University (Abuja (FCT)). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/graphic-designer-job-at-prime-university\n\n5. Several vacancies, EKO Hotels & Suites (Victoria Island, Lagos). Closes 30 Dec.\nhttps://jobnow.ng/latest-jobs-at-eko-hotels-suites/\n\n6. Double Qualified Nurse, Homa Clinic & Maternity Home (Ogun). Closes 31 Dec.\nhttps://www.myjobmag.com/job/double-qualified-nurse-homa-clinic-maternity-home\n\n7. 3 vacancies, Neovarsity Africa (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011318/neovarsity-africa-job-recruitment-3-positions.html\n\n8. HR/ Administrative Manager, employer confidential (Nigeria). Closes 13 Feb.\nhttps://www.jobberman.com/listings/hr-administrative-manager-k72knx\n\n9. Procurement and Logistics Officer, Dispute Resolution and Development Initiative (Kano). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/procurement-and-logistics-officer-job-at-dispute-resolution-and-development-initiative\n\n10. IT Product Manager/Director, Speedaf Nigeria Limited (Lagos). Deadline not stated.\nhttps://jobnow.ng/it-product-manager-director-at-speedaf-nigeria-limited/\n\n62 new roles were added today. See all 525 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/12260733.png",
    "created": "2026-12-26T07:33:46.367637+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 131,
@@ -503,6 +503,13 @@
   {
    "id": "12251124",
    "when": "2026-12-25T11:25:11.487823+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  },
+  {
+   "id": "12260733",
+   "when": "2026-12-26T07:34:32.724820+00:00",
    "results": [
     "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
    ]
@@ -1144,6 +1151,5 @@
   "b2e8d42e1508": "2026-12-26",
   "cba3916a21d1": "2026-12-26",
   "27670155c69b": "2026-12-26"
- },
- "wait_for": "12260733"
+ }
 }
