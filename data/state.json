@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802154,
+ "tg_offset": 108802155,
  "drafts": {
   "12232146": {
    "id": "12232146",
@@ -475,7 +475,7 @@
    "post": "New vacancies worth a look this Sunday.\n\n1. English Language Presenter, Manchester International School (Taraba). Closes 31 Dec.\nhttps://www.myjobmag.com/job/english-language-presenter-manchester-international-school\n\n2. 4 vacancies, Captain Residency Hotel (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011497/captain-residency-hotel-job-recruitment-4-position.html\n\n3. Customer Service Representative, a Reputable Commercial Bank – Kennedia Consulting Limited (KCL) – 2 Openings (Nigeria (various)). Closes 31 Dec.\nhttps://jobnow.ng/customer-service-representative-at-a-reputable-commercial-bank-kennedia-consulting-limited-kcl-2-openings/\n\n4. Assistant Sales Manager, employer confidential (Nigeria). Closes 14 Feb.\nhttps://www.jobberman.com/listings/assistant-sales-manager-9kwzzp\n\n5. HR Manager, Bolton White Group (Abuja (FCT)). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/hr-manager-job-at-bolton-white-group\n\n6. Gas - Generator Maintenance and Technician, Viju Industries Nigeria Limited (Ogun). Closes 31 Dec.\nhttps://www.myjobmag.com/job/gas-generator-maintenance-and-technician-viju-industries-nigeria-limited\n\n7. 5 vacancies, Maciland Group of Hospitals (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011503/maciland-group-of-hospitals-job-recruitment-5-posi.html\n\n8. Customer Service Representative, LEAM Consulting Limited (Gate, Ibadan). Closes 10 Jan.\nhttps://jobnow.ng/customer-service-representative-at-leam-consulting-limited-17/\n\n9. Student Counsellor and Marketing Officer, employer confidential (Nigeria). Closes 16 Feb.\nhttps://www.jobberman.com/listings/student-counsellor-education-marketer-wrwv75\n\n10. Several vacancies, TV Deluxe Global (Surulere, Lagos). Closes 31 Jan.\nhttps://www.jobgurus.com.ng/jobs/view/job-openings-at-tv-deluxe-global\n\n45 new roles were added today. See all 570 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/12270732.png",
    "created": "2026-12-27T07:32:36.662041+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 148,
@@ -577,6 +577,13 @@
   {
    "id": "12260733",
    "when": "2026-12-26T07:34:32.724820+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  },
+  {
+   "id": "12270732",
+   "when": "2026-12-27T07:39:49.212399+00:00",
    "results": [
     "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
    ]
@@ -1288,6 +1295,5 @@
   "d769898aee55": "2026-12-27",
   "14ffda1c6680": "2026-12-27",
   "a549fe530b73": "2026-12-27"
- },
- "wait_for": "12270732"
+ }
 }
