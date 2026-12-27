@@ -469,6 +469,73 @@
     32,
     33
    ]
+  },
+  "12270732": {
+   "id": "12270732",
+   "post": "New vacancies worth a look this Sunday.\n\n1. English Language Presenter, Manchester International School (Taraba). Closes 31 Dec.\nhttps://www.myjobmag.com/job/english-language-presenter-manchester-international-school\n\n2. 4 vacancies, Captain Residency Hotel (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011497/captain-residency-hotel-job-recruitment-4-position.html\n\n3. Customer Service Representative, a Reputable Commercial Bank – Kennedia Consulting Limited (KCL) – 2 Openings (Nigeria (various)). Closes 31 Dec.\nhttps://jobnow.ng/customer-service-representative-at-a-reputable-commercial-bank-kennedia-consulting-limited-kcl-2-openings/\n\n4. Assistant Sales Manager, employer confidential (Nigeria). Closes 14 Feb.\nhttps://www.jobberman.com/listings/assistant-sales-manager-9kwzzp\n\n5. HR Manager, Bolton White Group (Abuja (FCT)). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/hr-manager-job-at-bolton-white-group\n\n6. Gas - Generator Maintenance and Technician, Viju Industries Nigeria Limited (Ogun). Closes 31 Dec.\nhttps://www.myjobmag.com/job/gas-generator-maintenance-and-technician-viju-industries-nigeria-limited\n\n7. 5 vacancies, Maciland Group of Hospitals (Lagos). Closes 30 Dec.\nhttps://www.hotnigerianjobs.com/hotjobs/1011503/maciland-group-of-hospitals-job-recruitment-5-posi.html\n\n8. Customer Service Representative, LEAM Consulting Limited (Gate, Ibadan). Closes 10 Jan.\nhttps://jobnow.ng/customer-service-representative-at-leam-consulting-limited-17/\n\n9. Student Counsellor and Marketing Officer, employer confidential (Nigeria). Closes 16 Feb.\nhttps://www.jobberman.com/listings/student-counsellor-education-marketer-wrwv75\n\n10. Several vacancies, TV Deluxe Global (Surulere, Lagos). Closes 31 Jan.\nhttps://www.jobgurus.com.ng/jobs/view/job-openings-at-tv-deluxe-global\n\n45 new roles were added today. See all 570 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
+   "image": "docs/cards/12270732.png",
+   "created": "2026-12-27T07:32:36.662041+00:00",
+   "status": "pending",
+   "report": {
+    "MyJobMag": {
+     "links": 148,
+     "read": 60,
+     "new": 45,
+     "with_deadline": 36,
+     "structured": 36,
+     "error": ""
+    },
+    "Hot Nigerian Jobs": {
+     "links": 67,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobberman": {
+     "links": 48,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobgurus": {
+     "links": 21,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    },
+    "Jobnow": {
+     "links": 10,
+     "read": 0,
+     "new": 0,
+     "with_deadline": 0,
+     "structured": 0,
+     "error": ""
+    }
+   },
+   "flagged": 0,
+   "jobs": [
+    "b78c6389569a",
+    "af528200c76f",
+    "3b57c7d0aa92",
+    "a5e480dace81",
+    "b2840f49981d",
+    "d427546959f9",
+    "1fcf58efa44e",
+    "d769898aee55",
+    "14ffda1c6680",
+    "a549fe530b73"
+   ],
+   "email": "sent to 1 address",
+   "tg_message_ids": [
+    35,
+    36
+   ]
   }
  },
  "posted": [
@@ -1061,24 +1128,84 @@
   "https://www.myjobmag.com/job/phonics-teacher-great-heights-academy": "2026-12-26T07:33:25.850487+00:00",
   "https://www.hotnigerianjobs.com/hotjobs/1011631/renaissance-african-energy-company-limited-interns.html": "2026-12-26T07:33:32.087764+00:00",
   "https://www.hotnigerianjobs.com/hotjobs/1011628/renaissance-african-energy-company-2027-internship.html": "2026-12-26T07:33:34.219628+00:00",
-  "https://www.jobgurus.com.ng/jobs/view/job-openings-at-tv-deluxe-global": "2026-12-26T07:33:42.473895+00:00"
+  "https://www.jobgurus.com.ng/jobs/view/job-openings-at-tv-deluxe-global": "2026-12-26T07:33:42.473895+00:00",
+  "https://www.myjobmag.com/job/marketing-and-communications-officer-atmosfair-1": "2026-12-27T07:31:09.745688+00:00",
+  "https://www.myjobmag.com/job/junior-recruiter-whip-smart-service-providers-limited-5": "2026-12-27T07:31:11.014736+00:00",
+  "https://www.myjobmag.com/job/mental-health-nurse-psychiatric-nurse-ward-manager-de-bahbis-first-healthcare-ltd": "2026-12-27T07:31:12.295772+00:00",
+  "https://www.myjobmag.com/job/internal-audit-and-compliance-manager": "2026-12-27T07:31:13.577434+00:00",
+  "https://www.myjobmag.com/job/business-development-officer-hotel-franchise-expansion-total-data-limited": "2026-12-27T07:31:14.841063+00:00",
+  "https://www.myjobmag.com/job/creative-writer-whip-smart-service-providers-limited": "2026-12-27T07:31:16.111230+00:00",
+  "https://www.myjobmag.com/job/gas-generator-maintenance-and-technician-viju-industries-nigeria-limited": "2026-12-27T07:31:17.379603+00:00",
+  "https://www.myjobmag.com/job/van-sales-executive-lagos-bons-industries-limited": "2026-12-27T07:31:18.691015+00:00",
+  "https://www.myjobmag.com/job/solar-engineer-power-ark-infrastructure-ltd": "2026-12-27T07:31:19.948500+00:00",
+  "https://www.myjobmag.com/job/field-sales-representative-7": "2026-12-27T07:31:21.219955+00:00",
+  "https://www.myjobmag.com/job/it-analyst-placid-health-limited": "2026-12-27T07:31:22.480160+00:00",
+  "https://www.myjobmag.com/job/presenter-social-media-manager-brontiq-media-limited": "2026-12-27T07:31:23.755460+00:00",
+  "https://www.myjobmag.com/job/social-media-and-video-content-officer-naija-living": "2026-12-27T07:31:25.025914+00:00",
+  "https://www.myjobmag.com/job/head-of-operations-19": "2026-12-27T07:31:26.292191+00:00",
+  "https://www.myjobmag.com/jobs/abia-state-board-of-internal-revenue-service-abirs-recruitment-2026": "2026-12-27T07:31:27.553915+00:00",
+  "https://www.myjobmag.com/job/director-revenue-operations-direct-tax-informal-sector-and-non-tax": "2026-12-27T07:31:28.896731+00:00",
+  "https://www.myjobmag.com/job/director-internal-operations-and-technology": "2026-12-27T07:31:30.163761+00:00",
+  "https://www.myjobmag.com/job/director-compliance-enforcement-and-legal": "2026-12-27T07:31:31.423346+00:00",
+  "https://www.myjobmag.com/job/assistant-director-informal-sector": "2026-12-27T07:31:32.703631+00:00",
+  "https://www.myjobmag.com/job/assistant-director-formal-sector-zonal-coordination": "2026-12-27T07:31:33.960123+00:00",
+  "https://www.myjobmag.com/job/assistant-director-legal": "2026-12-27T07:31:35.205455+00:00",
+  "https://www.myjobmag.com/job/assistant-director-compliance-and-enforcement": "2026-12-27T07:31:36.458863+00:00",
+  "https://www.myjobmag.com/job/assistant-director-ict": "2026-12-27T07:31:37.716328+00:00",
+  "https://www.myjobmag.com/job/chief-revenue-manager": "2026-12-27T07:31:38.994136+00:00",
+  "https://www.myjobmag.com/job/revenue-manager": "2026-12-27T07:31:40.244353+00:00",
+  "https://www.myjobmag.com/job/assistant-revenue-manager": "2026-12-27T07:31:41.507381+00:00",
+  "https://www.myjobmag.com/job/revenue-officers": "2026-12-27T07:31:42.761425+00:00",
+  "https://www.myjobmag.com/job/assistant-revenue-officers": "2026-12-27T07:31:44.018961+00:00",
+  "https://www.myjobmag.com/job/trainee-revenue-officers": "2026-12-27T07:31:45.274193+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-moore-bishop-and-rooks-1": "2026-12-27T07:31:46.528308+00:00",
+  "https://www.myjobmag.com/job/experienced-tax-associate-tax-and-people-services-moore-bishop-rooks": "2026-12-27T07:31:47.791929+00:00",
+  "https://www.myjobmag.com/job/manager-tax-advisory-services-tax-and-people-services-moore-bishop-rooks": "2026-12-27T07:31:49.066056+00:00",
+  "https://www.myjobmag.com/job/accountant-hydropet-oil-services-limited": "2026-12-27T07:31:50.336647+00:00",
+  "https://www.myjobmag.com/job/senior-finance-officer-ceesolar": "2026-12-27T07:31:51.602390+00:00",
+  "https://www.myjobmag.com/jobs/latest-jobs-at-wakaeat": "2026-12-27T07:31:52.858724+00:00",
+  "https://www.myjobmag.com/job/graphic-and-motion-designer-wakaeat": "2026-12-27T07:31:54.117641+00:00",
+  "https://www.myjobmag.com/job/people-and-administrative-operations-officer-wakaeat": "2026-12-27T07:31:55.394898+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-hallmark-finance-company-limited": "2026-12-27T07:31:56.661622+00:00",
+  "https://www.myjobmag.com/job/hr-executive-hallmark-finance-company-limited": "2026-12-27T07:31:57.926304+00:00",
+  "https://www.myjobmag.com/job/finance-officer-hallmark-finance-company-limited": "2026-12-27T07:31:59.197434+00:00",
+  "https://www.myjobmag.com/job/business-head-hallmark-finance-company-limited": "2026-12-27T07:32:00.458275+00:00",
+  "https://www.myjobmag.com/job/treasury-manager-hallmark-finance-company-limited": "2026-12-27T07:32:01.728809+00:00",
+  "https://www.myjobmag.com/job/sme-officer-private-sector-lagos-hallmark-finance-company-limited": "2026-12-27T07:32:02.998609+00:00",
+  "https://www.myjobmag.com/job/sme-officer-private-sector-delta-hallmark-finance-company-limited": "2026-12-27T07:32:04.261855+00:00",
+  "https://www.myjobmag.com/job/sme-officer-private-sector-port-harcourt-hallmark-finance-company-limited": "2026-12-27T07:32:05.518251+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-manchester-international-school-1": "2026-12-27T07:32:06.796305+00:00",
+  "https://www.myjobmag.com/job/english-language-teacher-manchester-international-school": "2026-12-27T07:32:08.061831+00:00",
+  "https://www.myjobmag.com/job/head-of-secondary-school-manchester-international-school": "2026-12-27T07:32:09.341449+00:00",
+  "https://www.myjobmag.com/jobs/jobs-at-kiddies-cove-international-schools": "2026-12-27T07:32:10.604820+00:00",
+  "https://www.myjobmag.com/job/front-desk-officer-secretary-kiddies-cove-international-schools": "2026-12-27T07:32:11.879607+00:00",
+  "https://www.myjobmag.com/job/cca-teacher-secondary-kiddies-cove-international-schools": "2026-12-27T07:32:13.160873+00:00",
+  "https://www.myjobmag.com/job/class-assistants-grade-section-kiddies-cove-international-schools": "2026-12-27T07:32:14.428606+00:00",
+  "https://www.myjobmag.com/job/mathematics-teacher-secondary-kiddies-cove-international-schools": "2026-12-27T07:32:15.702498+00:00",
+  "https://www.myjobmag.com/job/grade-teacher-kiddies-cove-international-schools": "2026-12-27T07:32:16.992132+00:00",
+  "https://www.myjobmag.com/job/physics-teacher-secondary-kiddies-cove-international-schools": "2026-12-27T07:32:18.252810+00:00",
+  "https://www.myjobmag.com/job/english-teacher-secondary-kiddies-cove-international-schools": "2026-12-27T07:32:19.524000+00:00",
+  "https://www.myjobmag.com/job/projects-manager-power-and-distribution-hrleverage-africa": "2026-12-27T07:32:20.788035+00:00",
+  "https://www.myjobmag.com/jobs/job-offers-at-graceland-schools-enugu": "2026-12-27T07:32:22.070005+00:00",
+  "https://www.myjobmag.com/job/english-language-teacher-graceland-schools-enugu-2": "2026-12-27T07:32:23.347558+00:00",
+  "https://www.myjobmag.com/job/social-studies-teacher-graceland-schools-enugu-1": "2026-12-27T07:32:24.622074+00:00"
  },
  "report": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sources": {
    "MyJobMag": {
-    "links": 131,
+    "links": 148,
     "read": 60,
-    "new": 59,
-    "with_deadline": 51,
-    "structured": 51,
+    "new": 45,
+    "with_deadline": 36,
+    "structured": 36,
     "error": ""
    },
    "Hot Nigerian Jobs": {
-    "links": 74,
-    "read": 2,
-    "new": 2,
-    "with_deadline": 2,
+    "links": 67,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
     "structured": 0,
     "error": ""
    },
@@ -1091,10 +1218,10 @@
     "error": ""
    },
    "Jobgurus": {
-    "links": 29,
-    "read": 1,
-    "new": 1,
-    "with_deadline": 1,
+    "links": 21,
+    "read": 0,
+    "new": 0,
+    "with_deadline": 0,
     "structured": 0,
     "error": ""
    },
@@ -1107,8 +1234,8 @@
     "error": ""
    }
   },
-  "new": 62,
-  "open": 525
+  "new": 45,
+  "open": 570
  },
  "offered": {
   "3a17a1e6a32d": "2026-12-24",
@@ -1150,6 +1277,17 @@
   "7b3efd3410be": "2026-12-26",
   "b2e8d42e1508": "2026-12-26",
   "cba3916a21d1": "2026-12-26",
-  "27670155c69b": "2026-12-26"
- }
+  "27670155c69b": "2026-12-26",
+  "b78c6389569a": "2026-12-27",
+  "af528200c76f": "2026-12-27",
+  "3b57c7d0aa92": "2026-12-27",
+  "a5e480dace81": "2026-12-27",
+  "b2840f49981d": "2026-12-27",
+  "d427546959f9": "2026-12-27",
+  "1fcf58efa44e": "2026-12-27",
+  "d769898aee55": "2026-12-27",
+  "14ffda1c6680": "2026-12-27",
+  "a549fe530b73": "2026-12-27"
+ },
+ "wait_for": "12270732"
 }
