@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802155,
+ "tg_offset": 108802156,
  "drafts": {
   "12242105": {
    "id": "12242105",
@@ -341,7 +341,7 @@
    "post": "Here are some of today's new jobs in Nigeria, 28 December.\n\n1. Enhanced Problem-Solving Engineer, Renaissance Africa Energy Company Limited (Port Harcourt, Rivers). Closes 31 Dec.\nhttps://www.myjobmag.com/job/enhanced-problem-solving-engineer-renaissance-africa-energy-company-limited\n\n2. Farm Manager, employer confidential (Nigeria). Closes 14 Feb.\nhttps://www.jobberman.com/listings/farm-manager-j62ggz\n\n3. 3 vacancies, Renaissance African Energy Company Limited Internship & Exp. (Rivers). Closes 17 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1011631/renaissance-african-energy-company-limited-interns.html\n\n4. Graphic / Creative Designer, iLEAD AFRICA (Abuja). Closes 31 Dec.\nhttps://www.myjobmag.com/job/graphic-creative-designer-ilead-africa\n\n5. Field Officer, employer confidential (Nigeria). Closes 15 Mar.\nhttps://www.jobberman.com/listings/field-officer-x8x9ez\n\n6. Head of Human Resources, Ideas House (Lagos). Closes 31 Dec.\nhttps://www.myjobmag.com/job/head-of-human-resources-ideas-house\n\n7. Quantity Surveyor, employer confidential (Nigeria). Closes 12 Feb.\nhttps://www.jobberman.com/listings/quantity-surveyor-6qzw2j\n\n8. Talent & Learning Officer, Ideas House (Nigeria (various)). Closes 31 Dec.\nhttps://www.myjobmag.com/job/talent-and-learning-officer-ideas-house\n\n9. Online Content Creator, employer confidential (Nigeria). Closes 16 Mar.\nhttps://www.jobberman.com/listings/online-content-creator-5pvnq2\n\n10. Customer Service Representative, Hafbam Properties (Lagos). Closes 3 Jan.\nhttps://www.myjobmag.com/job/customer-service-representative-hafbam-properties\n\n77 new roles were added today. See all 646 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/12280758.png",
    "created": "2026-12-28T07:58:58.525013+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 178,
@@ -450,6 +450,13 @@
   {
    "id": "12270732",
    "when": "2026-12-27T07:39:49.212399+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  },
+  {
+   "id": "12280758",
+   "when": "2026-12-28T08:01:48.095590+00:00",
    "results": [
     "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
    ]
@@ -1257,6 +1264,5 @@
   "62651e01ebe9": "2026-12-28",
   "db0c67b8ee8c": "2026-12-28",
   "f19c5b645b4d": "2026-12-28"
- },
- "wait_for": "12280758"
+ }
 }
