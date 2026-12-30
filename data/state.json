@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802157,
+ "tg_offset": 108802158,
  "drafts": {
   "12270732": {
    "id": "12270732",
@@ -207,7 +207,7 @@
    "post": "Fresh job openings across Nigeria today, 30 December.\n\n1. Head of Admissions, Corona Schools (Lagos). Closes 2 Jan.\nhttps://www.myjobmag.com/job/head-of-admissions-corona-schools\n\n2. 8 vacancies, Domeo Resources International (DRI) (Abuja). Closes 3 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1012230/domeo-resources-international-dri-job-recruitment.html\n\n3. Admin Manager, BRAE Therapi Centre (Maryland, Lagos). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/admin-manager-job-at-brae-therapi-centre\n\n4. Customer Care/Sales Officer, Zenith Carex International Limited (Owerri, Imo). Closes 3 Jan.\nhttps://jobnow.ng/customer-care-sales-officer-at-zenith-carex-international-limited-2/\n\n5. Junior Quantity Surveyor, employer confidential (Nigeria). Closes 28 Jan.\nhttps://www.jobberman.com/listings/junior-quantity-surveyor-n9262k\n\n6. Content Creator, Hafbam Properties (Lagos). Closes 3 Jan.\nhttps://www.myjobmag.com/job/content-creator-hafbam-properties\n\n7. 5 vacancies, Momsar Financial Consulting Services (Abuja (FCT)). Closes 4 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1011921/momsar-financial-consulting-services-job-recruitme.html\n\n8. Customer Care Representative, Runs and Trails Enterprises (Mushin, Lagos). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/customer-care-representative-job-at-runs-and-trails-enterprises\n\n9. Marketing & Reservations Support (CSR) – Hospitality & Lifestyle, Elevare Human Solutions Limited (Lekki Phase). Deadline not stated.\nhttps://jobnow.ng/marketing-reservations-support-csr-hospitality-lifestyle-at-elevare-human-solutions-limited/\n\n10. Project/Operation Manager, employer confidential (Nigeria). Closes 28 Feb.\nhttps://www.jobberman.com/listings/project-manageroperation-manager-6qz948\n\n115 new roles were added today. See all 880 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/12300744.png",
    "created": "2026-12-30T07:45:00.694306+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 61,
@@ -330,6 +330,13 @@
   {
    "id": "12290753",
    "when": "2026-12-29T07:53:50.113241+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  },
+  {
+   "id": "12300744",
+   "when": "2026-12-30T07:52:05.569058+00:00",
    "results": [
     "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
    ]
@@ -1430,6 +1437,5 @@
   "20d252eeb7f7": "2026-12-30",
   "3ece7b0a6921": "2026-12-30",
   "d8d91b6f1763": "2026-12-30"
- },
- "wait_for": "12300744"
+ }
 }
