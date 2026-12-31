@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802158,
+ "tg_offset": 108802159,
  "drafts": {
   "12280758": {
    "id": "12280758",
@@ -207,7 +207,7 @@
    "post": "New vacancies worth a look this Thursday.\n\n1. Accountant, Hafbam Properties (Lagos). Closes 3 Jan.\nhttps://www.myjobmag.com/job/accountant-hafbam-properties\n\n2. 3 vacancies, Reputable Company (Lagos). Closes 4 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1012650/reputable-company-job-recruitment-3-positions.html\n\n3. Administrative, Operations & Business Development Manager, BRAE Therapi Centre (Maryland, Lagos). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/administrative-operations-business-development-manager-job-at-brae-therapi-centre\n\n4. Customer Service Representative, Palace Workers Solutions (Ogba, Ikeja Lagos). Closes 5 Jan.\nhttps://jobnow.ng/customer-service-representative-at-palace-workers-solutions-2/\n\n5. Graduate Administrative Assistant, employer confidential (Nigeria). Closes 27 Jan.\nhttps://www.jobberman.com/listings/graduate-administrative-assistant-9kw7w6\n\n6. Social Media Manager, Hafbam Properties (Lagos). Closes 3 Jan.\nhttps://www.myjobmag.com/job/social-media-manager-hafbam-properties\n\n7. Several vacancies, Abril Farms and Agricultural Services (Lagos). Closes 4 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1012400/abril-farms-and-agricultural-services-job-recruitm.html\n\n8. Civil Engineer, Compovine Technology Limited (Lagos). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/civil-engineer-job-at-compovine-technology-limited\n\n9. HR & Business Operations Intern (Hybrid), Human Resource Business Partner Limited (Lagos (Hybrid)). Closes 10 Jan.\nhttps://jobnow.ng/hr-business-operations-intern-hybrid-at-human-resource-business-partner-limited/\n\n10. Property Sales Executive, employer confidential (Nigeria). Closes 26 Feb.\nhttps://www.jobberman.com/listings/real-estate-sales-lead-d948ww\n\n119 new roles were added today. See all 984 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/12310748.png",
    "created": "2026-12-31T07:48:12.960643+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 58,
@@ -337,6 +337,13 @@
   {
    "id": "12300744",
    "when": "2026-12-30T07:52:05.569058+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  },
+  {
+   "id": "12310748",
+   "when": "2026-12-31T07:48:32.367928+00:00",
    "results": [
     "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
    ]
@@ -1574,6 +1581,5 @@
   "2028ba1c1fec": "2026-12-31",
   "cdac5e1b8dc5": "2026-12-31",
   "ba7d484e99ef": "2026-12-31"
- },
- "wait_for": "12310748"
+ }
 }
