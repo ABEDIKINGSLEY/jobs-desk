@@ -1,5 +1,5 @@
 {
- "tg_offset": 108802164,
+ "tg_offset": 108802165,
  "drafts": {
   "12300744": {
    "id": "12300744",
@@ -341,7 +341,7 @@
    "post": "Hiring now in Nigeria: a selection of new roles for 2 January.\n\n1. Customer Service Officer, Tatum Bank (Lagos). Closes 5 Jan.\nhttps://www.myjobmag.com/job/customer-service-officer-tatum-bank\n\n2. 3 vacancies, Hello Products Limited (Lagos). Closes 6 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1012690/hello-products-limited-job-recruitment-3-positions.html\n\n3. Business Development Officer, Rex Microfinance Bank (Garki). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/business-development-officer-job-at-rex-microfinance-bank-1\n\n4. Customer Relationship Officer, Staredge Public Health Concept (Kubwa, Abuja (FCT)). Closes 12 Jan.\nhttps://jobnow.ng/customer-relationship-officer-at-staredge-public-health-concept/\n\n5. Sales Development Representative, employer confidential (Remote). Closes 30 Mar.\nhttps://www.jobberman.com/listings/sales-development-representative-j6284r\n\n6. Fiber Optics Engineer (FTTH), Rexifi (Asaba; Ikorodu; Lekki). Closes 6 Jan.\nhttps://www.myjobmag.com/job/fiber-optics-engineer-ftth-rexifi\n\n7. 3 vacancies, InvolveHCM (Lagos). Closes 7 Jan.\nhttps://www.hotnigerianjobs.com/hotjobs/1012458/involvehcm-job-recruitment-3-positions.html\n\n8. General Manager (HR Background), Work Dey HR Services (Utako, Abuja (FCT)). Deadline not stated.\nhttps://www.jobgurus.com.ng/jobs/view/general-manager-hr-background-job-at-work-dey-hr-services\n\n9. Front Desk Officer, STEM Kitchen Limited (No). Closes 30 Jan.\nhttps://jobnow.ng/front-desk-officer-at-stem-kitchen-limited/\n\n10. Regional Business Development Manager, employer confidential (Nigeria). Closes 31 Mar.\nhttps://www.jobberman.com/listings/regional-business-development-manager-x8xvpj\n\n43 new roles were added today. See all 1128 open jobs by state and sector, with closing dates: https://abedikingsley.github.io/jobs-desk/\n\nApply only through the official link. Never pay anyone for a job, a form or an interview.\n\n#NigeriaJobs #JobsInNigeria #Hiring #Careers",
    "image": "docs/cards/01020802.png",
    "created": "2027-01-02T08:02:20.263772+00:00",
-   "status": "pending",
+   "status": "posted",
    "report": {
     "MyJobMag": {
      "links": 120,
@@ -485,6 +485,13 @@
   {
    "id": "01010834",
    "when": "2027-01-01T08:35:30.327153+00:00",
+   "results": [
+    "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
+   ]
+  },
+  {
+   "id": "01020802",
+   "when": "2027-01-02T08:02:48.331664+00:00",
    "results": [
     "✅ LinkedIn Page: sent to Make.com, which posts it to the LinkedIn Page within a minute"
    ]
@@ -1978,6 +1985,5 @@
   "5c3d370061cb": "2027-01-02",
   "ad092b772a6c": "2027-01-02",
   "6bc13ddbf325": "2027-01-02"
- },
- "wait_for": "01020802"
+ }
 }
